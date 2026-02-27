@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>200 Hours Foundational YTTC •
+    Institute</title>
+
+  <!-- Bootstrap 4 -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="/css/global.css">
+
+  <!-- START: THEME OVERRIDES (Royal blue, no gradients) -->
+  <style>
+    :root {
+      --royal: #0b2a4a;
+      --royal-700: #0a2440;
+      --royal-50: #f4f6fa;
+      --accent: #2a6f97;
+      --ink: #0b2a4a;
+      --muted: #667085;
+      --card: #fff;
+      --ring: rgba(42, 111, 151, .18);
+      --shadow: 0 10px 28px rgba(11, 42, 74, .10);
+      --radius: 16px;
+    }
+
+    .btn-pill {
+      background: var(--royal);
+      color: #fff !important;
+      border: none
+    }
+
+    .btn-pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(11, 42, 74, .18)
+    }
+
+    .navbar-evy .brand-mark {
+      background: var(--royal) !important
+    }
+
+    a {
+      color: var(--accent)
+    }
+
+    a:hover {
+      color: var(--royal)
+    }
+
+    .badge-soft {
+      background: var(--royal-50);
+      color: var(--royal);
+      border-radius: 999px;
+      padding: .25rem .6rem;
+      font-weight: 700;
+      font-size: .8rem
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px)
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: none;
+      transition: opacity .6s ease, transform .6s ease
+    }
+  </style>
+  <!-- END: THEME OVERRIDES -->
+
+  <style>
+    :root {
+      --ink: #0a2c4f;
+      --leaf: #2a9d8f;
+      --saffron: #f4a261;
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --muted: #667085;
+      --ring: rgba(42, 157, 143, .22);
+      --shadow: 0 10px 30px rgba(10, 44, 79, .10);
+      --radius: 16px;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--ink);
+    }
+
+    a {
+      color: var(--leaf)
+    }
+
+    a:hover {
+      color: var(--saffron)
+    }
+
+    /* ========== Floating WhatsApp ========== */
+    .whatsapp-fab {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 1051;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, .20);
+    }
+
+    .whatsapp-fab:hover {
+      transform: translateY(-2px)
+    }
+
+    /* Page specific styles */
+    .hero {
+      position: relative;
+      min-height: 68vh;
+      display: flex;
+      align-items: center;
+      color: #fff;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: -10% -10% 0 -10%;
+      background: url('/img/bg-second.jpg') center/cover no-repeat;
+      filter: contrast(1.05) saturate(1.05);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(10, 44, 79, .85), rgba(42, 157, 143, .75));
+    }
+
+    .hero .wrap {
+      position: relative;
+      z-index: 2
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .2rem;
+      font-weight: 700;
+      opacity: .9
+    }
+
+    .hero h1 {
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      line-height: 1.1;
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      margin: .4rem 0 1rem;
+    }
+
+    .hero p.lead {
+      max-width: 720px;
+      opacity: .95
+    }
+
+    .btn-pill {
+      border-radius: 999px;
+      padding: .7rem 1.4rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, var(--royal), var(--leaf));
+      color: #fff !important;
+      border: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .btn-pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, .18)
+    }
+
+    /* Training Overview Cards */
+    .training-overview {
+      margin-top: -60px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .overview-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      border: 1px solid rgba(10, 44, 79, .06);
+      box-shadow: var(--shadow);
+      padding: 2rem;
+      text-align: center;
+      height: 100%;
+      transition: transform .25s ease;
+    }
+
+    .overview-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .overview-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--royal), var(--leaf));
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin: 0 auto 1rem;
+    }
+
+    .overview-title {
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 0.5rem;
+    }
+
+    .overview-value {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--leaf);
+    }
+
+    /* Modules Section */
+    .module-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      border: 1px solid rgba(10, 44, 79, .06);
+      box-shadow: var(--shadow);
+      padding: 2rem;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .module-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 36px rgba(10, 44, 79, .16);
+    }
+
+    .module-content {
+      flex: 1;
+    }
+
+    #modules .row {
+      align-items: stretch;
+    }
+
+    #modules .module-image-wrapper {
+      height: 100%;
+      min-height: 380px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #modules .module-image-wrapper img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .module-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .module-number {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--royal), var(--leaf));
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-right: 1rem;
+      flex-shrink: 0;
+    }
+
+    .module-title {
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0;
+      line-height: 1.3;
+    }
+
+    .module-duration {
+      background: var(--royal-50);
+      color: var(--royal);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-left: auto;
+    }
+
+    .module-content {
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .module-content ul {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0;
+    }
+
+    .module-content li {
+      padding: 0.5rem 0;
+      position: relative;
+      padding-left: 1.5rem;
+    }
+
+    .module-content li:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--leaf);
+      font-weight: bold;
+    }
+
+    /* Community Service Section */
+    .community-service {
+      background: linear-gradient(135deg, var(--royal), var(--leaf));
+      color: white;
+      border-radius: var(--radius);
+      padding: 3rem 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .community-service::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 200px;
+      height: 200px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      transform: translate(50%, -50%);
+    }
+
+    .community-service h3 {
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      color: white;
+      margin-bottom: 1rem;
+    }
+
+    .community-service-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      margin: 0 auto 1.5rem;
+    }
+
+    /* Stats section */
+    .stats-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(10, 44, 79, .06);
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--royal);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      background: var(--royal-50);
+      border-radius: var(--radius);
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 1rem;
+    }
+
+    /* Responsive adjustments for modules section */
+    @media (max-width: 991.98px) {
+      #modules .module-image-wrapper {
+        min-height: 280px;
+      }
+    }
+
+    @media (max-width: 767.98px) {
+      #modules .module-image-wrapper {
+        min-height: 250px;
+      }
+    }
+  </style>
+  <link rel="shortcut icon" href="/img/Everest-Yoga-logo.png" type="image/x-icon">
+</head>
+
+<body>
+
+  <!-- NAVBAR (copied from founder/index.html) -->
+  <nav class="navbar navbar-expand-lg navbar-light navbar-evy">
+    <div class="container">
+      <!-- Brand with logo -->
+      <a class="navbar-brand d-flex" href="/">
+        <img src="/img/Everest-Yoga-logo.png" alt="Everest Yoga Logo" class="navbar-logo">
+        <span class="navbar-brand-text">Everest Yoga & Pilates Institute</span>
+      </a>
+
+      <!-- Hamburger button for mobile -->
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#evyNav" aria-controls="evyNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="evyNav">
+        <ul class="navbar-nav ml-auto">
+          <!-- Home -->
+          <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+
+          <!-- About Us (dropdown) -->
+          <li class="nav-item dropdown">
+            <!-- Parent toggle keeps behaviour of opening the menu on click (not navigating).
+                The actual "About Us" overview page is provided as a menu item below. -->
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              About Us
+            </a>
+            <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+              <!-- Extra explicit menu item linking to the standalone About page -->
+              <a class="dropdown-item" href="/about-us/">About Overview</a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="/who-we-are/">Who We Are</a>
+              <a class="dropdown-item" href="/founder/">Founder – Managing Director</a>
+              <a class="dropdown-item" href="/facilitators/">Facilitators</a>
+              <a class="dropdown-item" href="/centre-heads/">Centre Heads</a>
+              <a class="dropdown-item" href="/guest-faculty/">Guest Faculty</a>
+              <a class="dropdown-item" href="/our-studios/">Our Franchise Centres</a>
+              <a class="dropdown-item" href="/testimonials/">Testimonial</a>
+            </div>
+          </li>
+
+          <!-- Yoga (with submenu) -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="yogaDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              Yoga
+            </a>
+            <div class="dropdown-menu" aria-labelledby="yogaDropdown">
+              <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" id="fusionDropdown" role="button" aria-haspopup="true"
+                  aria-expanded="false">
+                  Fusion Yoga Teacher Training
+                </a>
+                <div class="dropdown-menu" aria-labelledby="fusionDropdown">
+                  <a class="dropdown-item" href="/200Hrs-Foundational-YTTC/">200 Hrs Foundational YTTC</a>
+                  <a class="dropdown-item" href="/500Hrs-Foundational-YTTC/">500 Hrs Professional YTTC</a>
+                  <a class="dropdown-item" href="/Air-Borne-Athletic-TT/">Air Borne Athletic TTC</a>
+                  <a class="dropdown-item" href="/Prenatal-Yoga-TT/">Prenatal Yoga TTC</a>
+                </div>
+              </div>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="/Group-Yoga-Class/">Group Yoga Class</a>
+              <a class="dropdown-item" href="/Kids-Yoga-Class/">Kids Yoga Class</a>
+              <a class="dropdown-item" href="/Therapy-Yoga-Class/">Therapy Yoga Class</a>
+              <a class="dropdown-item" href="/Private-Yoga-Class/">Private Yoga Class</a>
+            </div>
+          </li>
+
+          <!-- Pilates (with submenu) -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="pilatesDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              Pilates
+            </a>
+            <div class="dropdown-menu" aria-labelledby="pilatesDropdown">
+              <a class="dropdown-item" href="/Pilates-Fitness-Classes/">Pilates Fitness Classes</a>
+              <div class="dropdown-divider"></div>
+              <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#" id="pilatesTrainingDropdown" role="button"
+                  aria-haspopup="true" aria-expanded="false">
+                  Pilates Teacher Training
+                </a>
+                <div class="dropdown-menu" aria-labelledby="pilatesTrainingDropdown">
+                  <a class="dropdown-item" href="/200Hrs-Pilates-TT/">200 Hrs Pilates Teacher Training</a>
+                  <a class="dropdown-item" href="/500Hrs-Pilates-TT/">500 Hrs Pilates Teacher Training</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+
+          <li class="nav-item"><a class="nav-link" href="/store/">Store</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-light ml-lg-2" href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container wrap text-center">
+      <span class="eyebrow">Yoga Alliance USA Certified • Foundational Level</span>
+      <h1 class="text-white">200 Hours Foundational Yoga Teacher Training</h1>
+      <p class="lead mx-auto">Transform your practice and share the gift of yoga. Our comprehensive 200-hour program
+        blends traditional wisdom with modern teaching methods, preparing you to guide others on their yogic journey.
+      </p>
+      <div class="mt-4">
+        <a href="/contact-us/#form" class="btn btn-pill btn-lg mr-3">Enroll Now</a>
+        <a href="#modules" class="btn btn-outline-light">View Curriculum</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- TRAINING OVERVIEW -->
+  <section class="training-overview py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 mb-4 reveal">
+          <div class="overview-card">
+            <div class="overview-icon">
+              <i class="fas fa-calendar-alt"></i>
+            </div>
+            <h5 class="overview-title">Duration</h5>
+            <div class="overview-value">Residential: 30 Days<br>Non-Residential: 75 Days<br>Online: 5 Weeks</div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4 reveal">
+          <div class="overview-card">
+            <div class="overview-icon">
+              <i class="fas fa-globe"></i>
+            </div>
+            <h5 class="overview-title">Format</h5>
+            <div class="overview-value">Online & Onsite<br>Residential &<br>Non-Residential</div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4 reveal">
+          <div class="overview-card">
+            <div class="overview-icon">
+              <i class="fas fa-certificate"></i>
+            </div>
+            <h5 class="overview-title">Certification</h5>
+            <div class="overview-value">Yoga Alliance USA<br>Registered (RYT 200)</div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4 reveal">
+          <div class="overview-card">
+            <div class="overview-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h5 class="overview-title">Community Service</h5>
+            <div class="overview-value">Certificate<br>Included</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OBJECTIVE -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <h2 style="font-family:'Playfair Display',serif; font-weight:700;">Program Objective</h2>
+        <div
+          style="height: 3px; width: 60px; background: linear-gradient(135deg, var(--royal), var(--leaf)); margin: 1rem auto;">
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <div class="text-center">
+            <p class="fs-5 text-muted mb-4">The objective of taking our 200 hours Foundational Yoga Teacher Training is
+              multi-dimensional. It <strong class="fw-bold">equips learners with the knowledge, skills, and confidence
+                to both deepen their own practice and share yoga safely and authentically with others</strong>.</p>
+            <div class="row text-center mt-5">
+              <div class="col-md-4 mb-3">
+                <div class="stats-card">
+                  <span class="stat-number">9</span>
+                  <span class="stat-label">Comprehensive Modules</span>
+                </div>
+              </div>
+              <div class="col-md-4 mb-3">
+                <div class="stats-card">
+                  <span class="stat-number">200</span>
+                  <span class="stat-label">Training Hours</span>
+                </div>
+              </div>
+              <div class="col-md-4 mb-3">
+                <div class="stats-card">
+                  <span class="stat-number">3</span>
+                  <span class="stat-label">Learning Formats</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MODULES SECTION (Alternating content + image) ========== -->
+  <section id="modules" class="py-5" style="background: var(--bg);">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <h2 style="font-family:'Playfair Display',serif; font-weight:700;">Training Modules</h2>
+        <p class="text-muted">200 Hour Detailed Syllabus (Yoga Alliance aligned)</p>
+        <div
+          style="height:3px;width:60px;background:linear-gradient(135deg,var(--royal),var(--leaf));margin:1rem auto;">
+        </div>
+      </div>
+
+      <!-- Module 1 -->
+      <div class="row mb-5 reveal">
+        <div class="col-lg-6 mb-4 mb-lg-0 d-flex">
+          <div class="module-card">
+            <div class="module-header">
+              <div class="module-number">1</div>
+              <div class="flex-grow-1">
+                <h4 class="module-title">YOGA MODULE 1: ASANAS</h4>
+                <span class="module-duration">Core Practice</span>
+              </div>
+            </div>
+            <div class="module-content">
+              <p>We teach traditional yogasanas (Raj Yoga, Hatha Yoga, Ashtanga) as well as modern forms of yoga which
+                are taught at level 1, 2, & 3. These levels are based on beginner, intermediate & advanced level of
+                practice.</p>
+              <p>Everest's self created series of asanas based on seven spinal movements are absolutely noteworthy. Hot
+                Yoga, Yin Yoga, Restorative Yoga, Athletic Yoga, Rhythmic Yoga, Artistic Yoga and many more forms are
+                taught. Yoga with a variety of props makes our training courses unique.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex">
+          <div class="module-image-wrapper">
+            <img src="https://i.pinimg.com/736x/58/4f/da/584fda4ced36f2cb2805891348362ea3.jpg?q=80&w=1200&auto=format&fit=crop"
+              alt="Asanas practice">
+          </div>
+        </div>
+      </div>
+
+      <!-- Module 2 -->
+      <div class="row mb-5 flex-lg-row-reverse reveal">
+        <div class="col-lg-6 mb-4 mb-lg-0 d-flex">
+          <div class="module-card">
+            <div class="module-header">
+              <div class="module-number">2</div>
+              <div class="flex-grow-1">
+                <h4 class="module-title">YOGA MODULE 2: PRANAYAMA</h4>
+                <span class="module-duration">Breathwork</span>
+              </div>
+            </div>
+            <div class="module-content">
+              <p>Comprehensive training in the science and practice of pranayama (breath control). Students learn
+                various breathing techniques that form the foundation of advanced yogic practices.</p>
+              <ul>
+                <li>Traditional pranayama techniques</li>
+                <li>Breath awareness and control</li>
+                <li>Integration with asana practice</li>
+                <li>Therapeutic applications</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex">
+          <div class="module-image-wrapper">
+            <img src="https://i.pinimg.com/1200x/46/a7/43/46a743c05798abc9c75d60398f9ff99a.jpg?q=80&w=1200&auto=format&fit=crop"
+              alt="Pranayama">
+          </div>
+        </div>
+      </div>
+
+      <!-- Module 3 -->
+      <div class="row mb-5 reveal">
+        <div class="col-lg-6 mb-4 mb-lg-0 d-flex">
+          <div class="module-card">
+            <div class="module-header">
+              <div class="module-number">3</div>
+              <div class="flex-grow-1">
+                <h4 class="module-title">YOGA MODULE 3: MUDRA, BANDHA, DRISHTI</h4>
+                <span class="module-duration">Advanced Techniques</span>
+              </div>
+            </div>
+            <div class="module-content">
+              <p>Understanding and implementation of mudras, bandhas & drishtis during the training takes the student
+                forward through the yogic practices.</p>
+              <ul>
+                <li>Hand mudras and their significance</li>
+                <li>Energy locks (bandhas)</li>
+                <li>Focused gaze techniques (drishti)</li>
+                <li>Integration in practice</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex">
+          <div class="module-image-wrapper">
+            <img src="https://i.pinimg.com/1200x/76/1a/b6/761ab63e6fe71b9d8a86cc9558878e00.jpg" alt="Mudra and Bandha">
+          </div>
+        </div>
+      </div>
+
+      <!-- Module 4 -->
+      <div class="row mb-5 flex-lg-row-reverse reveal">
+        <div class="col-lg-6 mb-4 mb-lg-0 d-flex">
+          <div class="module-card">
+            <div class="module-header">
+              <div class="module-number">4</div>
+              <div class="flex-grow-1">
+                <h4 class="module-title">YOGA MODULE 4: SHATKARMAS</h4>
+                <span class="module-duration">Cleansing Practices</span>
+              </div>
+            </div>
+            <div class="module-content">
+              <p>Cleansing of the physical body is primary in yogic practice. We teach objectives, methods & precautions
+                of detoxification practices.</p>
+              <ul>
+                <li>Jal Neti & Rubber Neti</li>
+                <li>Shankprakshalan</li>
+                <li>Kunjal & Kapal Bhati</li>
+                <li>Tratak and other cleansing techniques</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex">
+          <div class="module-image-wrapper">
+            <img src="https://i.pinimg.com/736x/18/b8/af/18b8af1f285d67f616a25e70b5980663.jpg?q=80&w=1200&auto=format&fit=crop"
+              alt="Shatkarmas">
+          </div>
+        </div>
+      </div>
+
+      <!-- Module 5 -->
+      <div class="row mb-5 reveal">
+        <div class="col-lg-6 mb-4 mb-lg-0 d-flex">
+          <div class="module-card">
+            <div class="module-header">
+              <div class="module-number">5</div>
+              <div class="flex-grow-1">
+                <h4 class="module-title">YOGA MODULE 5: YOGIC HUMANITIES</h4>
+                <span class="module-duration">Philosophy & Ethics</span>
+              </div>
+            </div>
+            <div class="module-content">
+              <p>This module is devoted to yogic philosophy which gives in-depth knowledge of types of yoga schools. An
+                introduction to 'Patanjali Sutras' is foundational towards becoming a yoga teacher.</p>
+              <ul>
+                <li>Tridosha & Pancha Prana</li>
+                <li>Yogic Ethics & Guidelines</li>
+                <li>Koshas & Chakras</li>
+                <li>Kundalini and associated aspects</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex">
+          <div class="module-image-wrapper">
+            <img src="https://i.pinimg.com/1200x/8a/2e/00/8a2e00f5acd45f807d0f10f10cd57ef6.jpg"
+              alt="Philosophy">
+          </div>
+        </div>
+      </div>
+
+      <!-- Module 6 -->
+      <div class="row mb-5 flex-lg-row-reverse reveal">
+        <div class="col-lg-6 mb-4 mb-lg-0 d-flex">
+          <div class="module-card">
+            <div class="module-header">
+              <div class="module-number">6</div>
+              <div class="flex-grow-1">
+                <h4 class="module-title">YOGA MODULE 6: MEDITATION</h4>
+                <span class="module-duration">Mind Training</span>
+              </div>
+            </div>
+            <div class="module-content">
+              <p>Covers scientific aspects of meditation as well as practical classroom practice of a variety of
+                meditation techniques.</p>
+              <ul>
+                <li>Yoga Nidra</li>
+                <li>Chakra Meditation</li>
+                <li>Soham Meditation</li>
+                <li>Silent Meditation practices</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex">
+          <div class="module-image-wrapper">
+            <img src="https://i.pinimg.com/736x/fa/f9/28/faf928aaf8485bada8d3e679a6a8e1fa.jpg"
+              alt="Meditation">
+          </div>
+        </div>
+      </div>
+
+      <!-- Module 7 -->
+      <div class="row mb-5 reveal">
+        <div class="col-lg-6 mb-4 mb-lg-0 d-flex">
+          <div class="module-card">
+            <div class="module-header">
+              <div class="module-number">7</div>
+              <div class="flex-grow-1">
+                <h4 class="module-title">YOGA MODULE 7: ANATOMY & PHYSIOLOGY</h4>
+                <span class="module-duration">Body Science</span>
+              </div>
+            </div>
+            <div class="module-content">
+              <p>This module is theoretical and enables the yoga teacher to connect the knowledge of yoga to the body.
+              </p>
+              <ul>
+                <li>Musculoskeletal, respiratory, cardiovascular, nervous & other body systems</li>
+                <li>Human Spine - Misalignments & Corrections</li>
+                <li>Muscular Action & Function</li>
+                <li>Injury Prevention & Management</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex">
+          <div class="module-image-wrapper">
+            <img src="https://i.pinimg.com/1200x/37/e2/d8/37e2d85b150e6b3b0caac40082dc42bf.jpg" alt="Anatomy">
+          </div>
+        </div>
+      </div>
+
+      <!-- Module 8 -->
+      <div class="row mb-5 flex-lg-row-reverse reveal">
+        <div class="col-lg-6 mb-4 mb-lg-0 d-flex">
+          <div class="module-card">
+            <div class="module-header">
+              <div class="module-number">8</div>
+              <div class="flex-grow-1">
+                <h4 class="module-title">YOGA MODULE 8: PROFESSIONAL SKILLS</h4>
+                <span class="module-duration">Teaching Excellence</span>
+              </div>
+            </div>
+            <div class="module-content">
+              <p>Comprehensive training to develop professional teaching skills and business acumen for yoga
+                instructors.</p>
+              <ul>
+                <li>Employability Skills</li>
+                <li>Student-Teacher Relationship</li>
+                <li>Lesson Planning & Sequencing</li>
+                <li>Business Aspects of Yoga</li>
+                <li>Class & Student Management</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex">
+          <div class="module-image-wrapper">
+            <img src="https://i.pinimg.com/736x/2a/c5/02/2ac502f669b0b2fc0bb448f4874a3d6a.jpg"
+              alt="Professional skills">
+          </div>
+        </div>
+      </div>
+
+      <!-- Module 9 -->
+      <div class="row mb-2 reveal">
+        <div class="col-lg-6 mb-4 mb-lg-0 d-flex">
+          <div class="module-card">
+            <div class="module-header">
+              <div class="module-number">9</div>
+              <div class="flex-grow-1">
+                <h4 class="module-title">YOGA MODULE 9: PRACTICUM</h4>
+                <span class="module-duration">Hands-on Application</span>
+              </div>
+            </div>
+            <div class="module-content">
+              <p>This module is devoted to the practical display of knowledge, understanding, application, skills and
+                experiences across the whole syllabus.</p>
+              <ul>
+                <li>Teaching practice sessions</li>
+                <li>Peer feedback & assessment</li>
+                <li>Real-world application</li>
+                <li>Portfolio development</li>
+                <li>Final certification assessment</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex">
+          <div class="module-image-wrapper">
+            <img src="https://i.pinimg.com/1200x/e7/df/7e/e7df7ee69a7808438e23c6c38ff11474.jpg"
+              alt="Practicum">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERNSHIP OPPORTUNITIES -->
+  <section id="internship" class="py-5" style="background: var(--royal-50);">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Text Content -->
+        <div class="col-lg-6 mb-4 mb-lg-0 reveal">
+          <span class="badge-soft mb-2">Real-World Training</span>
+          <h2 style="font-family:'Playfair Display',serif; font-weight:700;">
+            Internship Opportunities
+          </h2>
+          <p class="text-muted">
+            As part of our Yoga Teacher Training program, we provide structured internships in
+            <strong>group classes, kids’ batches, and therapy-based sessions</strong>.
+            These opportunities help trainees gain <strong>real-life teaching experience</strong>,
+            strengthen their confidence, and refine classroom management skills under professional guidance.
+          </p>
+          <p class="text-muted">
+            Upon successful completion, students are awarded an
+            <strong>Internship Certificate</strong> in recognition of their practical training.
+            <em>80% attendance is compulsory</em> to receive the certificate.
+          </p>
+          <!-- <div class="mt-3">
+          <a href="#apply" class="btn btn-pill">Apply Now</a>
+          <a href="#contact" class="btn btn-outline-dark btn-pill" 
+             style="border:1px solid rgba(11,42,74,.2)">Get Details</a>
+        </div> -->
+        </div>
+
+        <!-- Image / Visual -->
+        <div class="col-lg-6 reveal">
+          <div class="h-100" style="border-radius:16px; overflow:hidden; box-shadow: var(--shadow);">
+            <img src="https://images.pexels.com/photos/3768895/pexels-photo-3768895.jpeg" alt="Internship Yoga Training"
+              style="width:100%; height:100%; object-fit:cover;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY SERVICE -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <div class="community-service">
+            <div class="community-service-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h3>"Teaching Yoga, Touching Lives"</h3>
+            <p class="mb-4">As part of our Yoga Teacher Training, students engage in community service through free yoga
+              sessions and outreach activities. This hands-on experience allows you to practice your teaching skills
+              while making a positive impact in your community.</p>
+            <p class="mb-0"><strong>On completion, you will be awarded a Community Service Certificate</strong>
+              recognizing your contribution to spreading wellness and the yogic lifestyle.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <div class="cta-section">
+            <h2>Ready to Begin Your Teaching Journey?</h2>
+            <p class="text-muted mb-4">Join hundreds of graduates who have transformed their lives and are now sharing
+              the gift of yoga worldwide. Your journey starts here.</p>
+            <div class="d-flex flex-wrap justify-content-center">
+              <a href="/contact-us/#form" class="btn btn-pill btn-lg mr-3 mb-2">Enroll Now</a>
+              <!-- <a href="#" class="btn btn-outline-primary btn-lg mb-2">Download Brochure</a> -->
+            </div>
+            <p class="mt-3 mb-0"><small class="text-muted">Early bird discounts available • Flexible payment plans •
+                Scholarship opportunities</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER (reuse on every page) ========== -->
+  <footer class="footer-evy">
+    <div class="container">
+      <div class="row">
+        <!-- Brand / About -->
+        <div class="col-md-4 mb-4">
+          <div class="logo mb-2">
+            Everest Yoga & Pilates Institute
+          </div>
+          <p class="text-muted mb-3" style="max-width:420px">
+            Authentic Yoga Education blending traditional wisdom with modern pedagogy, Pilates Education & Professional
+            Training, Premium Equipments
+          </p>
+          <div class="social">
+            <a aria-label="Instagram" href="https://www.instagram.com/everestyogapilatesinstitute/" target="_blank"
+              rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+            <a aria-label="YouTube" href="https://www.youtube.com/@everestyogapilatesinstitute/videos" target="_blank"
+              rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+            <a aria-label="Facebook" href="https://www.facebook.com/EverestyogaPilatesinstitute/" target="_blank"
+              rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+            <a aria-label="LinkedIn" href="https://www.linkedin.com/company/everest-yoga-institute/about/"
+              target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-2 mb-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="/">Home</a></li>
+            <li><a href="/contact-us/">Enquiry</a></li>
+            <li><a href="/who-we-are/">Who We Are</a></li>
+            <li><a href="/centre-heads/">Centre Heads</a></li>
+            <li><a href="/guest-faculty/">Guest Faculty</a></li>
+          </ul>
+        </div>
+
+        <!-- Programs -->
+        <div class="col-md-3 mb-4">
+          <h6>Programs</h6>
+          <ul class="list-unstyled">
+            <li><a href="/Group-Yoga-Class/">Yoga</a></li>
+            <li><a href="/200Hrs-Pilates-TT/">Pilates Training</a></li>
+            <li><a href="/200Hrs-Foundational-YTTC/">YTTC 200</a></li>
+            <li><a href="/500Hrs-Foundational-YTTC/">YTTC 500</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact / Newsletter -->
+        <div class="col-md-3 mb-4">
+          <h6>Contact</h6>
+          <p class="mb-1"><i class="fa-solid fa-location-dot"></i> Ludhiana, Punjab, India</p>
+          <p class="mb-1"><i class="fa-solid fa-phone"></i> <a href="tel:+919501934392">+91 9501-9 34-392</a></p>
+          <p class="mb-1"><i class="fa-solid fa-phone"></i> <a href="tel:+919501934391">+91 9501-934-391</a></p>
+          <p class="mb-3 d-flex align-items-center"><i class="fa-solid fa-envelope mr-2"></i> <a
+              href="mailto:yogainstituteeverest@gmail.com">yogainstituteeverest@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="bottom py-3 mt-2 text-center">
+        <small>© 2025 Everest Yoga & Pilates Institute, LLC. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="whatsapp-fab" href="https://wa.me/919501934391" target="_blank" rel="noopener"
+    aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp" style="font-size:1.4rem"></i>
+  </a>
+
+  <!-- ========== GLOBAL SCRIPTS (keep once site-wide) ========== -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/effect.js"></script>
+  <script src="/js/home.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Who We Are -
+    Institute</title>
+
+  <!-- Bootstrap 4 -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/global.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Roboto&display=swap"
+    rel="stylesheet">
+
+  <!-- ========== GLOBAL STYLES (keep once site-wide) ========== -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --ink: #0a2c4f;
+
+      /* Primary yoga blue */
+      --leaf: #2a9d8f;
+      /* Calm green accent */
+      --saffron: #f4a261;
+      /* Warm highlight */
+      --bg: #f7f8fb;
+      /* Light background */
+      --card: #ffffff;
+      --muted: #667085;
+      --ring: rgba(42, 157, 143, .22);
+      --shadow: 0 10px 30px rgba(10, 44, 79, .10);
+      --radius: 16px;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--ink);
+    }
+
+    a {
+      color: var(--leaf)
+    }
+
+    a:hover {
+      color: var(--saffron)
+    }
+
+    /* ========== NAVBAR (glassy, sticky) ========== */
+    .navbar-evy {
+      position: sticky;
+      top: 0;
+      z-index: 1050;
+      background: rgba(255, 255, 255, .85) !important;
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(10, 44, 79, .06);
+      transition: box-shadow .2s ease;
+    }
+
+    .navbar-evy.nav-shadow {
+      box-shadow: 0 8px 24px rgba(10, 44, 79, .10);
+    }
+
+    .navbar-evy .navbar-brand {
+      display: flex;
+      align-items: center;
+      font-weight: 700;
+      color: var(--ink) !important;
+      font-family: "Playfair Display", serif;
+    }
+
+    .navbar-evy .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      margin-right: .6rem;
+      background: linear-gradient(135deg, var(--leaf), var(--saffron));
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.05rem;
+      box-shadow: 0 6px 16px rgba(10, 44, 79, .1)
+    }
+
+    .navbar-evy .nav-link {
+      font-weight: 600;
+      color: var(--ink) !important;
+      opacity: .9;
+    }
+
+    .navbar-evy .nav-link:hover,
+    .navbar-evy .dropdown-item:hover {
+      color: var(--leaf) !important;
+    }
+
+    .navbar-evy .dropdown-menu {
+      border-radius: 12px;
+      border: 1px solid rgba(10, 44, 79, .08);
+      box-shadow: var(--shadow);
+    }
+
+    /* ========== FOOTER ========== */
+    .footer-evy {
+      background: var(--bg);
+      border-top: 1px solid rgba(10, 44, 79, .06);
+      padding-top: 54px;
+    }
+
+    .footer-evy .logo {
+      display: flex;
+      align-items: center;
+      font-weight: 700;
+      color: var(--ink);
+      font-family: "Playfair Display", serif;
+    }
+
+    .footer-evy .logo .brand-mark {
+      margin-right: .6rem;
+    }
+
+    .footer-evy h6 {
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 1rem
+    }
+
+    .footer-evy a {
+      color: var(--ink);
+      opacity: .85;
+      text-decoration: none
+    }
+
+    .footer-evy a:hover {
+      opacity: 1;
+      color: var(--leaf)
+    }
+
+    .footer-evy .social a {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      margin-right: .4rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      border: 1px solid rgba(10, 44, 79, .08);
+    }
+
+    .footer-evy .newsletter .form-control {
+      border-radius: 12px;
+      border: 1px solid rgba(10, 44, 79, .15)
+    }
+
+    .footer-evy .newsletter .form-control:focus {
+      border-color: var(--leaf);
+      box-shadow: 0 0 0 6px var(--ring)
+    }
+
+    .footer-evy .bottom {
+      border-top: 1px solid rgba(10, 44, 79, .06)
+    }
+
+    /* ========== Floating WhatsApp ========== */
+    .whatsapp-fab {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 1051;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, .20);
+    }
+
+    .whatsapp-fab:hover {
+      transform: translateY(-2px)
+    }
+  </style>
+  <style>
+    :root {
+      --royal: #0b2a4a;
+      /* new primary */
+      --royal-700: #0a2440;
+      --royal-50: #f4f6fa;
+      --accent: #2a6f97;
+      /* calm secondary */
+      --ink: #0b2a4a;
+      --muted: #667085;
+      --card: #fff;
+      --ring: rgba(42, 111, 151, .18);
+      --shadow: 0 10px 28px rgba(11, 42, 74, .10);
+      --radius: 16px;
+    }
+
+    /* kill gradients from old theme */
+    .btn-pill {
+      border-radius: 999px;
+      padding: .7rem 1.4rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, var(--royal), var(--leaf));
+      color: #fff !important;
+      border: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .btn-pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, .18)
+    }
+
+    .navbar-evy .brand-mark {
+      background: var(--royal) !important
+    }
+
+    a {
+      color: var(--accent)
+    }
+
+    a:hover {
+      color: var(--royal)
+    }
+
+    .badge-soft {
+      background: var(--royal-50);
+      color: var(--royal);
+      border-radius: 999px;
+      padding: .25rem .6rem;
+      font-weight: 700;
+      font-size: .8rem
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px)
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: none;
+      transition: opacity .6s ease, transform .6s ease
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #f9f9f9;
+      color: #0a2c4f;
+    }
+
+
+
+    /* HERO */
+    .hero {
+      background: url('https://everestyogainstitute.in/wp-content/uploads/2021/07/WhatsApp-Image-2021-07-29-at-6.14.50-PM.jpeg') center/cover no-repeat;
+      padding: 100px 0;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .hero .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .breadcrumb {
+      background: transparent;
+      justify-content: center;
+    }
+
+    .breadcrumb a {
+      color: #fff;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      font-weight: 600;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 1rem;
+    }
+
+    /* SECTION STYLES */
+    section {
+      padding: 80px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      font-weight: 600;
+    }
+
+    /* ABOUT TEXT */
+    .about-section img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    .about-text h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    /* CARDS */
+    .card-custom-offers {
+      border: none;
+      text-align: center;
+      padding: 30px;
+      background: #fff;
+      transition: all 0.3s ease;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    /* CARDS */
+    .card-custom {
+      border: none;
+      text-align: center;
+      padding: 30px;
+      background: #fff;
+      transition: all 0.3s ease;
+      border-radius: 10px;
+      min-height: 380px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .card-custom:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-custom .icon {
+      font-size: 2.5rem;
+      color: #0a2c4f;
+      margin-bottom: 15px;
+    }
+
+    .card-custom h5 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .card-custom p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    /* IMPACT SECTION */
+    .impact-box {
+      text-align: center;
+      padding: 30px;
+    }
+
+    .impact-box h3 {
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: #0a2c4f;
+    }
+
+    .impact-box p {
+      margin: 0;
+      color: #555;
+    }
+
+    /* CTA */
+    .cta {
+      background: #0a2c4f;
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .cta h2 {
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 20px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 767px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .about-section {
+        text-align: center;
+      }
+
+      .about-section img {
+        margin-top: 30px;
+      }
+    }
+
+    .btn-gradient {
+      background: linear-gradient(135deg, #0a2c4f, #2a9d8f, #f4a261);
+      color: #fff !important;
+      border-radius: 50px;
+      padding: 0.6rem 1.5rem;
+      transition: all .3s ease;
+    }
+
+    .btn-gradient:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .hero .overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom right, rgba(10, 44, 79, 0.6), rgba(42, 157, 143, 0.6));
+    }
+
+    .philosophy-text {
+      font-size: 1.2rem;
+      /* font-weight: 600; */
+      font-family: 'Playfair Display', serif;
+    }
+
+    .cert-badge {
+      padding: 1rem;
+      border-radius: 12px;
+      border: 2px solid rgba(42, 157, 143, 0.2);
+      background: rgba(42, 157, 143, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    .cert-link:hover .cert-badge {
+      transform: translateY(-3px);
+      border-color: var(--leaf);
+      background: rgba(42, 157, 143, 0.1);
+      box-shadow: 0 8px 20px rgba(42, 157, 143, 0.2);
+    }
+
+    .cert-link {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .cert-link:hover {
+      text-decoration: none;
+      color: var(--leaf);
+    }
+
+    @media (min-width: 992px) {
+      .philosophy-text {
+        font-size: 1.35rem;
+      }
+    }
+
+    /* About Section Improvements */
+    .about-section {
+      background: #f9f9f9;
+    }
+
+    .about-text-content {
+      padding: 0;
+    }
+
+    .about-text-content h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      color: var(--royal);
+      line-height: 1.3;
+      font-size: 1.8rem;
+    }
+
+    .about-paragraph {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--ink);
+      text-align: left;
+      margin-bottom: 1rem;
+    }
+
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(42, 157, 143, 0.08), rgba(10, 44, 79, 0.05));
+      border-left: 4px solid var(--leaf);
+      border-radius: 8px;
+    }
+
+    .highlight-box p {
+      font-size: 1rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .about-image-wrapper {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      height: 100%;
+    }
+
+    .about-image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .about-image-wrapper:hover img {
+      transform: scale(1.05);
+    }
+
+    /* Certification badges improvements */
+    .certifications-wrapper h6 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .certification-logos {
+      margin-top: 0.5rem;
+    }
+
+    .certification-logos .row {
+      margin: 0 -0.5rem;
+    }
+
+    .certification-logos .col-4 {
+      padding: 0 0.5rem;
+    }
+
+    .cert-badge {
+      padding: 0.8rem;
+      border-radius: 10px;
+      border: 2px solid rgba(42, 157, 143, 0.15);
+      background: rgba(42, 157, 143, 0.05);
+      transition: all 0.3s ease;
+      text-align: center;
+    }
+
+    .cert-badge small {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--royal);
+      display: block;
+      margin-top: 0.4rem;
+    }
+
+    .cert-link:hover .cert-badge {
+      transform: translateY(-3px);
+      border-color: var(--leaf);
+      background: rgba(42, 157, 143, 0.1);
+      box-shadow: 0 8px 20px rgba(42, 157, 143, 0.2);
+    }
+
+    /* Mobile Responsive Adjustments */
+    @media (max-width: 991.98px) {
+      .about-text-content {
+        text-align: left;
+        margin-bottom: 2rem;
+      }
+
+      .about-text-content h2 {
+        font-size: 1.6rem;
+      }
+
+      .about-paragraph {
+        font-size: 0.95rem;
+      }
+
+      .about-image-wrapper {
+        margin-top: 0;
+        height: auto;
+      }
+    }
+
+    @media (max-width: 767.98px) {
+      .about-text-content h2 {
+        font-size: 1.4rem;
+      }
+
+      .about-paragraph {
+        font-size: 0.9rem;
+        line-height: 1.6;
+      }
+
+      .cert-badge {
+        padding: 0.6rem;
+      }
+
+      .cert-badge i {
+        font-size: 1.5rem !important;
+      }
+
+      .cert-badge small {
+        font-size: 0.65rem;
+      }
+
+      .highlight-box p {
+        font-size: 0.9rem;
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      .about-section {
+        padding: 3rem 0 !important;
+      }
+
+      .about-text-content {
+        padding: 0;
+      }
+
+      .about-text-content h2 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+      }
+
+      .about-paragraph {
+        margin-bottom: 0.8rem;
+      }
+    }
+  </style>
+  <link rel="shortcut icon" href="/img/Everest-Yoga-logo.png" type="image/x-icon">
+</head>
+
+<body>
+
+ <!-- NAVBAR (copied from founder/index.html) -->
+  <nav class="navbar navbar-expand-lg navbar-light navbar-evy">
+    <div class="container">
+      <!-- Brand with logo -->
+      <a class="navbar-brand d-flex" href="/">
+        <img src="/img/Everest-Yoga-logo.png" alt="Everest Yoga Logo" class="navbar-logo">
+        <span class="navbar-brand-text">Everest Yoga & Pilates Institute</span>
+      </a>
+
+      <!-- Hamburger button for mobile -->
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#evyNav" aria-controls="evyNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="evyNav">
+        <ul class="navbar-nav ml-auto">
+          <!-- Home -->
+          <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+
+          <!-- About Us (dropdown) -->
+          <li class="nav-item dropdown">
+            <!-- Parent toggle keeps behaviour of opening the menu on click (not navigating).
+                 The actual "About Us" overview page is provided as a menu item below. -->
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              About Us
+            </a>
+            <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+              <!-- Extra explicit menu item linking to the standalone About page -->
+              <a class="dropdown-item" href="/about-us/">About Overview</a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="/who-we-are/">Who We Are</a>
+              <a class="dropdown-item" href="/founder/">Founder – Managing Director</a>
+              <a class="dropdown-item" href="/facilitators/">Facilitators</a>
+              <a class="dropdown-item" href="/centre-heads/">Centre Heads</a>
+              <a class="dropdown-item" href="/guest-faculty/">Guest Faculty</a>
+              <a class="dropdown-item" href="/our-studios/">Our Franchise Centres</a>
+              <a class="dropdown-item" href="/testimonials/">Testimonial</a>
+            </div>
+          </li>
+
+          <!-- Yoga (with submenu) -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="yogaDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              Yoga
+            </a>
+            <div class="dropdown-menu" aria-labelledby="yogaDropdown">
+              <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#" id="fusionDropdown" role="button" aria-haspopup="true"
+                  aria-expanded="false">
+                  Fusion Yoga Teacher Training
+                </a>
+                <div class="dropdown-menu" aria-labelledby="fusionDropdown">
+                  <a class="dropdown-item" href="/200Hrs-Foundational-YTTC/">200 Hrs Foundational YTTC</a>
+                  <a class="dropdown-item" href="/500Hrs-Foundational-YTTC/">500 Hrs Professional YTTC</a>
+                  <a class="dropdown-item" href="/Air-Borne-Athletic-TT/">Air Borne Athletic TTC</a>
+                  <a class="dropdown-item" href="/Prenatal-Yoga-TT/">Prenatal Yoga TTC</a>
+                </div>
+              </div>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="/Group-Yoga-Class/">Group Yoga Class</a>
+              <a class="dropdown-item" href="/Kids-Yoga-Class/">Kids Yoga Class</a>
+              <a class="dropdown-item" href="/Therapy-Yoga-Class/">Therapy Yoga Class</a>
+              <a class="dropdown-item" href="/Private-Yoga-Class/">Private Yoga Class</a>
+            </div>
+          </li>
+
+          <!-- Pilates (with submenu) -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="pilatesDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              Pilates
+            </a>
+            <div class="dropdown-menu" aria-labelledby="pilatesDropdown">
+              <a class="dropdown-item" href="/Pilates-Fitness-Classes/">Pilates Fitness Classes</a>
+              <div class="dropdown-divider"></div>
+              <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#" id="pilatesTrainingDropdown" role="button"
+                  aria-haspopup="true" aria-expanded="false">
+                  Pilates Teacher Training
+                </a>
+                <div class="dropdown-menu" aria-labelledby="pilatesTrainingDropdown">
+                  <a class="dropdown-item" href="/200Hrs-Pilates-TT/">200 Hrs Pilates Teacher Training</a>
+                  <a class="dropdown-item" href="/500Hrs-Pilates-TT/">500 Hrs Pilates Teacher Training</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+
+          <li class="nav-item"><a class="nav-link" href="/store/">Store</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-light ml-lg-2" href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- Hero Section -->
+  <section class="hero d-flex align-items-center"
+    style="min-height: 90vh; background: url('../img/bg-about.jpg') center/cover no-repeat; position:relative;">
+    <div class="overlay"></div>
+    <div class="container text-center text-white" data-aos="fade-up">
+      <h1 class="display-4 font-weight-bold text-white">Who We Are</h1>
+      <p class="lead">Empowering Health, Learning & Growth — All Under One Roof</p>
+      <!-- <p class="lead"><strong>Everest Yoga & Pilates Institute</strong>, your one-stop destination for holistic health, professional learning, and premium wellness equipment</p> -->
+      <!-- <p class="lead">“Yoga is skill in action – योगः कर्मसु कौशलम्”</p> -->
+      <a href="#about" class="btn btn-pill mt-3">Explore More</a>
+    </div>
+  </section>
+
+
+  <!-- PHILOSOPHY -->
+  <section class="about-section py-5" id="about">
+    <div class="container">
+      <div class="row gy-4">
+        <!-- Text Column -->
+        <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+          <div class="about-text-content">
+            <h2 class="mb-3">Empowering Health, Learning & Growth — All Under One Roof</h2>
+
+            <p class="about-paragraph mb-3">
+              Welcome to <strong>Everest Yoga & Pilates Institute</strong>, your one-stop destination for
+              holistic health, professional learning, and premium wellness equipment.
+            </p>
+
+            <p class="about-paragraph mb-3">
+              We bring together <strong>training and trading</strong> under one roof — empowering individuals to transform
+              their health, enhance their skills, and build a rewarding career in <strong>Yoga & Pilates</strong>. Whether
+              you want to learn, teach, or equip your studio, Everest offers it all.
+            </p>
+
+            <p class="about-paragraph mb-3">
+              From <strong>certified Yoga & Pilates Teacher Training Programs</strong> to a wide range of <strong> props,
+              reformers, and studio equipment</strong>, we're here to support your journey toward complete wellness.
+            </p>
+
+            <div class="highlight-box p-3 mb-3">
+              <p class="about-paragraph mb-0">
+                At Everest, it's all about <strong style="color: var(--leaf);">Health. Learning. Equipment.</strong> —
+                your complete path to a stronger, balanced, and more fulfilling life.
+              </p>
+            </div>
+
+            <!-- Certification Badges -->
+            <div class="certifications-wrapper mt-3">
+              <h6 class="text-muted mb-3">Our Certifications</h6>
+              <div class="certification-logos">
+                <div class="row g-3">
+                  <div class="col-4">
+                    <a href="/img/certificates/ISO RENEW.jpg" target="_blank" class="cert-link" title="ISO Certified">
+                      <div class="cert-badge">
+                        <i class="fas fa-certificate" style="font-size: 1.8rem; color: var(--leaf);"></i>
+                        <small class="d-block mt-2">ISO Certified</small>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="col-4">
+                    <a href="/img/certificates/Yoga Alliance USA Certified.pdf" class="cert-link" target="_blank" title="Yoga Alliance USA">
+                      <div class="cert-badge">
+                        <i class="fas fa-globe-americas" style="font-size: 1.8rem; color: var(--leaf);"></i>
+                        <small class="d-block mt-2">Yoga Alliance USA</small>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="col-4">
+                    <a href="/img/certificates/IYA RENEW.pdf" target="_blank" class="cert-link" title="Indian Yoga Association">
+                      <div class="cert-badge">
+                        <i class="fas fa-award" style="font-size: 1.8rem; color: var(--leaf);"></i>
+                        <small class="d-block mt-2">IYA Registered</small>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Image Column -->
+        <div class="col-lg-6 col-md-12">
+          <div class="about-image-wrapper">
+            <img src="../img/1who-we-are.jpg" alt="Everest Yoga & Pilates Institute" class="img-fluid rounded shadow-lg">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- AIM / VISION / MISSION -->
+  <!-- Cards Modern -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-custom p-4 shadow rounded-lg">
+            <div class="icon mb-3">🎯</div>
+            <h5 class="font-weight-bold">Our Aim</h5>
+            <p>We aim at bringing yoga and pilates at a global platform such that people increase <strong>SELF
+                AWARENESS</strong> towards overall health and work on <strong>SELF DEVELOPMENT</strong> and
+              simultaneously
+              contribute towards <strong>DEVELOPING OTHERS</strong>.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-custom p-4 shadow rounded-lg">
+            <div class="icon mb-3">🌟</div>
+            <h5 class="font-weight-bold">Our Vision</h5>
+            <p>We have a clear sense of purpose- <strong>to create a beautiful yogic world</strong>. To make this a
+              reality, we are visionary towards creating the best <strong>YOGA &amp; PILATES TEACHERS</strong> so as to
+              offer vast
+              variety of services in the field of yoga as well as pilates for all age groups, such that it is loved
+              &amp;
+              practiced by all. This enables us to realize our mission.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-custom p-4 shadow rounded-lg">
+            <div class="icon mb-3">📜</div>
+            <h5 class="font-weight-bold">Our Mission</h5>
+            <p>To Create a Healthy &amp; Happy World. <br>
+            <!-- ( Need more content for mission) -->
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="/img/group-indians.jpeg" alt="History" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+          <!-- <h2>Our History</h2> -->
+          <p>
+            Everest came into existence in 2001 &amp; got formally recognized and registered on January 1, 2014
+            with the Government of India, with our head office in Ludhiana, Punjab (India).</p>
+          <p>
+            At Everest Yoga &amp; Pilates Institute, we teach yoga as a combination of <strong>"TRADITIONAL YOGA &amp;
+              PHILOSOPHY"</strong> and <strong>"MODERN YOGIC SCIENCE"</strong>. <br>
+            <br>
+            We coach <strong>Pilates</strong> using a variety of <strong>Equipments</strong> and
+            props -Mat, Reformer, Wunda Chair, Caformer, Spine Corrector, Ladder Barrel, Motor Pilates.
+          <p>
+          <p>
+            Our yoga &amp; pilates training works on all layers of an individual- <strong>PHYSICAL HEALTH</strong>,
+            <strong>EMOTIONAL
+              STABILITY</strong>, <strong>MENTAL BALANCE</strong>, <strong>SOCIAL GROWTH</strong> &amp;
+            <strong>SPIRITUAL ELEVATION</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERINGS -->
+  <section class="py-5" style="background:#fff;">
+    <div class="container">
+      <div class="section-title mb-5">
+        <h2>What We Offer</h2>
+        <p class="text-muted mt-2">Comprehensive wellness solutions for your journey</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6 col-sm-6">
+          <div class="card-custom-offers h-100">
+            <div class="icon">📚</div>
+            <h5>Teacher Training</h5>
+            <p>Comprehensive Yoga & Pilates Teacher Training Programs</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6">
+          <div class="card-custom-offers h-100">
+            <div class="icon">🧘‍♀️</div>
+            <h5>Yoga</h5>
+            <p>Yoga classes, equipment, teacher training courses and more</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6">
+          <div class="card-custom-offers h-100">
+            <div class="icon">🏢</div>
+            <h5>Pilates</h5>
+            <p>Pilates classes, equipment, teacher training courses and more</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6">
+          <div class="card-custom-offers h-100">
+            <div class="icon">🛒</div>
+            <h5>Store & Equipment</h5>
+            <p>Premium yoga & pilates equipment, props, reformers and studio accessories</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- OUR CONTRIBUTION -->
+  <section class="py-5" style="background: linear-gradient(135deg, var(--royal), var(--accent)); color: white;">
+    <div class="container">
+      <div class="section-title text-center text-white mb-5">
+
+        <h2 class="text-white mt-3 mb-3">Our Contribution</h2>
+      </div>
+
+      <!-- Mission Vijay Corona Details -->
+      <div class="row justify-content-center">
+        <div class="col-lg-12">
+          <div class="row">
+            <div class="col-md-4 mb-4 d-flex">
+              <div class="card border-0 h-100 w-100"
+                style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px);">
+                <div class="card-body p-4 d-flex flex-column">
+                  <h4 class="text-white mb-3">5000+ candidates Trained</h4>
+                  <p class="text-white-50 mb-0 flex-grow-1 " style="text-align: justify;">
+                    Since 2014, 5000+ candidates of all age groups have taken up Yoga &amp; Pilates Teacher Training -
+                    online &amp; offline- from Everest &amp; they have transformed their life &amp; further transforming
+                    others!
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4 d-flex">
+              <div class="card border-0 h-100 w-100"
+                style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px);">
+                <div class="card-body p-4 d-flex flex-column">
+                  <h4 class="text-white mb-3">Mission Vijay Corona & Ghar Ghar Yoga</h4>
+                  <p class="text-white-50 mb-0 flex-grow-1" style="text-align: justify;">
+                    We effectively launched programs - MISSION VIJAY CORONA &amp; GHAR GHAR YOGA during
+                    pandemic COVID 19 in March 2020. This was an online program where we connected yoga leaders,
+                    yoga teachers, health care workers &amp; healers from all over the world and everyone rendered their
+                    services on our online platform. The intention behind the program was to unconditionally serve
+                    humanity to stay balanced, while the entire human race was restricted within the four walls.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4 d-flex">
+              <div class="card border-0 h-100 w-100"
+                style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px);">
+                <div class="card-body p-4 d-flex flex-column">
+                  <h4 class="text-white mb-3">CONDUCTING INTERNATIONAL YOGA FESTIVAL since 2021</h4>
+                  <p class="text-white-50 mb-0 flex-grow-1" style="text-align: justify;">
+                    Since 2021, we have been hosting an Online Yoga Festival bringing holistic wisdom to a global audience.
+Experts in Yoga, Ayurveda, and Naturopathy lead transformative online sessions.
+We unite spiritual teachers, kirtankaars, singers, healers, and dieticians on one platform.
+Our mission is to share diverse knowledge for complete well-being.
+Supporting mental, physical, emotional, and spiritual health remains at our core.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simple to Complex & Variations -->
+  <section>
+    <div class="row mt-4">
+      <!-- Simple to Complex -->
+      <div class="col-lg-6 mb-4">
+        <div class="method-card p-4 h-100 text-center">
+          <h5 class="text-royal mb-3">
+            <i class="fas fa-layer-group me-2"></i>
+            Simple to Complex
+          </h5>
+          <p class="text-muted mb-0">
+            With immense planning, we teach Yoga & Pilates by translating complex information into easily accessible
+            concepts during the first class.
+            This is how we move into Yogasanas and Pilates exercises — from basic to advanced.
+          </p>
+        </div>
+      </div>
+
+      <!-- Individual Variations -->
+      <div class="col-lg-6 mb-4">
+        <div class="method-card p-4 h-100 text-center">
+          <h5 class="text-royal mb-3">
+            <i class="fas fa-adjust me-2"></i>
+            Individual Variations
+          </h5>
+          <p class="text-muted mb-0">
+            We offer variations that work best for individual bodies.
+            Each pose and movement is effectively broken down so one can understand its key components —
+            then masterfully brought together in a sequence to allow for a truly embodied experience.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- JOB OPPORTUNITIES -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <div class="section-title">
+            <!-- <span class="badge-soft mb-2">Career Development</span> -->
+            <h2 class="mb-3">Job Opportunities</h2>
+          </div>
+          <div class="card border-0 shadow-lg p-4" style="border-radius: var(--radius);">
+            <div class="card-body">
+              <div class="icon mb-3">
+                <i class="fas fa-briefcase" style="font-size: 3rem; color: var(--royal);"></i>
+              </div>
+              <h5 class="mb-3">International Career Opportunities</h5>
+              <p class="text-muted mb-4">
+                We aim to create job opportunities at international level, in the field of yoga & pilates. Many of our
+                students earn while they learn!
+              </p>
+              <div class="row text-center">
+                <div class="col-md-4 mb-3">
+                  <div class="feature-stat">
+                    <h4 class="text-royal mb-1">Global</h4>
+                    <small class="text-muted">Job Creations</small>
+                  </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <div class="feature-stat">
+                    <h4 class="text-royal mb-1">Earn</h4>
+                    <small class="text-muted">While Learning</small>
+                  </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <div class="feature-stat">
+                    <h4 class="text-royal mb-1">Support</h4>
+                    <small class="text-muted">Career Guidance</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- YOUTH PROGRAMS & FESTIVALS -->
+  <section class="py-5" style="background: var(--royal-50);">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <div class="section-title text-left">
+            <h2 class="mb-3">Youth Programs & Festivals</h2>
+          </div>
+          <p class="lead mb-4">
+            We actively engage young minds through specialized programs and cultural celebrations.
+          </p>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <div class="d-flex align-items-start">
+                <div class="icon-circle me-3">
+                  <i class="fas fa-child text-white"></i>
+                </div>
+                <div>
+                  <h6 class="mb-1">Youth Festival</h6>
+                  <small class="text-muted">Encouraging young talent in yoga</small>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 mb-3">
+              <div class="d-flex align-items-start">
+                <div class="icon-circle me-3">
+                  <i class="fas fa-trophy text-white"></i>
+                </div>
+                <div>
+                  <h6 class="mb-1">Yogasana Competitions</h6>
+                  <small class="text-muted">District to international levels</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="text-muted">
+            We conduct International Yoga Festivals, Youth Yoga Festival & Yogasana Competitions at District, State,
+            National & International levels.
+          </p>
+        </div>
+        <div class="col-lg-6">
+          <img src="../img/youth-festival.jpeg" alt="Youth Programs" class="img-fluid rounded shadow">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPREHENSIVE PROGRAMS -->
+  <section class="py-5" style="background: var(--bg);">
+    <div class="container">
+      <div class="section-title text-center mb-5">
+        <!-- <span class="badge-soft">Comprehensive Offerings</span> -->
+        <h2 class="mt-3 mb-3">Yoga & Pilates for All</h2>
+        <p class="text-muted">International level programs designed for every stage of your journey</p>
+      </div>
+
+      <div class="row">
+        <!-- Teacher Training -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="program-card h-100 p-4 bg-white rounded shadow-sm">
+            <div class="icon mb-3">
+              <i class="fas fa-graduation-cap" style="font-size: 2.5rem; color: var(--royal);"></i>
+            </div>
+            <h5 class="mb-3">Teacher Training</h5>
+            <ul class="list-unstyled text-muted">
+              <li><i class="fas fa-check-circle text-success me-2"></i>Yoga Teacher Training</li>
+              <li><i class="fas fa-check-circle text-success me-2"></i>Pilates Teacher Training</li>
+              <li><i class="fas fa-check-circle text-success me-2"></i>Prenatal Yoga Training</li>
+              <li><i class="fas fa-check-circle text-success me-2"></i>Continuing Education</li>
+              <li><i class="fas fa-check-circle text-success me-2"></i>Suspension Based Training</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Specialized Programs -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="program-card h-100 p-4 bg-white rounded shadow-sm">
+            <div class="icon mb-3">
+              <i class="fas fa-heart" style="font-size: 2.5rem; color: var(--royal);"></i>
+            </div>
+            <h5 class="mb-3">Specialized Programs</h5>
+            <ul class="list-unstyled text-muted">
+              <li><i class="fas fa-check-circle text-success me-2"></i>Therapeutic Yoga</li>
+              <li><i class="fas fa-check-circle text-success me-2"></i>Corporate Yoga</li>
+              <li><i class="fas fa-check-circle text-success me-2"></i>Shatkarma Practices</li>
+              <li><i class="fas fa-check-circle text-success me-2"></i>Transformative Meditations</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Camps & Retreats -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="program-card h-100 p-4 bg-white rounded shadow-sm">
+            <div class="icon mb-3">
+              <i class="fas fa-mountain" style="font-size: 2.5rem; color: var(--royal);"></i>
+            </div>
+            <h5 class="mb-3">Retreats & Camps</h5>
+            <ul class="list-unstyled text-muted">
+              <li><i class="fas fa-check-circle text-success me-2"></i>Yoga Retreats</li>
+              <li><i class="fas fa-check-circle text-success me-2"></i>Adventure Camps</li>
+              <li><i class="fas fa-check-circle text-success me-2"></i>Workshops</li>
+              <li><i class="fas fa-check-circle text-success me-2"></i>Webinars & Seminars</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Equipment Training -->
+      <!-- <div class="row justify-content-center mt-4">
+        <div class="col-lg-8">
+          <div class="equipment-section p-4 bg-white rounded shadow-sm text-center">
+            <h6 class="text-royal mb-3">Pilates Equipment Training</h6>
+            <p class="text-muted mb-3">We coach pilates using a variety of professional equipment and props:</p>
+            <div class="equipment-tags">
+              <span class="badge badge-light me-2 mb-2">Mat</span>
+              <span class="badge badge-light me-2 mb-2">Reformer</span>
+              <span class="badge badge-light me-2 mb-2">Wunda Chair</span>
+              <span class="badge badge-light me-2 mb-2">Caformer</span>
+              <span class="badge badge-light me-2 mb-2">Spine Corrector</span>
+              <span class="badge badge-light me-2 mb-2">Ladder Barrel</span>
+              <span class="badge badge-light me-2 mb-2">Motor Pilates</span>
+            </div>
+          </div>
+        </div>
+      </div>
+       -->
+    </div>
+  </section>
+
+
+  <!-- Sanskrit Quote -->
+  <div class="text-center py-4">
+    <blockquote class="blockquote">
+      <p class="mb-2" style="font-family: 'Playfair Display', serif; font-size: 1.5rem;">
+        वसुधैव कुटुम्बकम्
+      </p>
+      <p class="mb-2" style="font-style: italic;">(vasudhaiva kutumbakam)</p>
+      <footer class="blockquote-footer mt-2">
+        Sanskrit phrase from Maha Upanishad, <cite title="One World Family">that means the whole world is one single
+          family</cite>
+      </footer>
+    </blockquote>
+  </div>
+
+  <!-- ========== FOOTER (reuse on every page) ========== -->
+  <footer class="footer-evy">
+    <div class="container">
+      <div class="row">
+        <!-- Brand / About -->
+        <div class="col-md-4 mb-4">
+          <div class="logo mb-2">
+             Everest Yoga & Pilates Institute
+          </div>
+          <p class="text-muted mb-3" style="max-width:420px">
+            Authentic Yoga Education blending traditional wisdom with modern pedagogy, Pilates Education & Professional Training,  Premium Equipments
+          </p>
+          <div class="social">
+            <a aria-label="Instagram" href="https://www.instagram.com/everestyogapilatesinstitute/" target="_blank" rel="noopener"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a aria-label="YouTube" href="https://www.youtube.com/@everestyogapilatesinstitute/videos" target="_blank" rel="noopener"><i
+                class="fa-brands fa-youtube"></i></a>
+            <a aria-label="Facebook" href="https://www.facebook.com/EverestyogaPilatesinstitute/" target="_blank" rel="noopener"><i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a aria-label="LinkedIn" href="https://www.linkedin.com/company/everest-yoga-institute/about/" target="_blank" rel="noopener"><i
+                class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-2 mb-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="/">Home</a></li>
+            <li><a href="/contact-us/">Enquiry</a></li>
+            <li><a href="/who-we-are/">Who We Are</a></li>
+            <li><a href="/centre-heads/">Centre Heads</a></li>
+            <li><a href="/guest-faculty/">Guest Faculty</a></li>
+          </ul>
+        </div>
+
+        <!-- Programs -->
+        <div class="col-md-3 mb-4">
+          <h6>Programs</h6>
+          <ul class="list-unstyled">
+            <li><a href="/Group-Yoga-Class/">Yoga</a></li>
+            <li><a href="/200Hrs-Pilates-TT/">Pilates Training</a></li>
+            <li><a href="/200Hrs-Foundational-YTTC/">YTTC 200</a></li>
+            <li><a href="/500Hrs-Foundational-YTTC/">YTTC 500</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact / Newsletter -->
+        <div class="col-md-3 mb-4">
+          <h6>Contact</h6>
+          <p class="mb-1"><i class="fa-solid fa-location-dot"></i> Ludhiana, Punjab, India</p>
+         <p class="mb-1"><i class="fa-solid fa-phone"></i> <a href="tel:+919501934392">+91 9501-9 34-392</a></p>
+          <p class="mb-1"><i class="fa-solid fa-phone"></i> <a href="tel:+919501934391" >+91 9501-934-391</a></p>
+          <p class="mb-3 d-flex align-items-center"><i class="fa-solid fa-envelope mr-2"></i> <a
+              href="mailto:yogainstituteeverest@gmail.com">yogainstituteeverest@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="bottom py-3 mt-2 text-center">
+        <small>© 2025 Everest Yoga & Pilates Institute, LLC. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="whatsapp-fab" href="https://wa.me/919501934391" target="_blank" rel="noopener"
+    aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp" style="font-size:1.4rem"></i>
+  </a>
+  <!-- ========== GLOBAL SCRIPTS (keep once site-wide) ========== -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Page Effects (no extra lib) -->
+   <script src="../js/home.js"></script>
+  <script src="../js/effect.js"></script>
+  <script>
+    // Add subtle shadow to navbar on scroll
+    (function () {
+      const nav = document.querySelector('.navbar-evy');
+      function onScroll() {
+        if (!nav) return;
+        if (window.scrollY > 6) nav.classList.add('nav-shadow');
+        else nav.classList.remove('nav-shadow');
+      }
+      onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+    })();
+
+    // Mark active nav item by URL (basic)
+    (function () {
+      var path = location.pathname.replace(/\/$/, '');
+      document.querySelectorAll('.navbar-evy .nav-link, .dropdown-item').forEach(function (a) {
+        var href = a.getAttribute('href') || '';
+        if (!href || href === '#') return;
+        var target = href.replace(/\/$/, '');
+        if (target && path.endsWith(target)) {
+          a.classList.add('active'); a.style.color = 'var(--leaf)';
+          var li = a.closest('.nav-item.dropdown'); if (li) { li.querySelector('.nav-link').classList.add('active'); }
+        }
+      });
+    })();
+  </script>
+</body>
+
+</html>

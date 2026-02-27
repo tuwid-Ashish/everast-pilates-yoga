@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>Our Teachers • Everest Yoga & Pilates Institute</title>
+
+  <!-- Bootstrap 4 (global) -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+
+  <!-- Fonts (global) -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons (global) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Global site CSS (navbar, footer, colors, etc.) -->
+  <link rel="stylesheet" href="../css/global.css">
+
+  <!-- Page-specific CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="/img/Everest-Yoga-logo.png" type="image/x-icon">
+</head>
+
+<body>
+  <!-- NAVBAR (copied from founder/index.html) -->
+  <nav class="navbar navbar-expand-lg navbar-light navbar-evy">
+    <div class="container">
+      <!-- Brand with logo -->
+      <a class="navbar-brand d-flex" href="/">
+        <img src="/img/Everest-Yoga-logo.png" alt="Everest Yoga Logo" class="navbar-logo">
+        <span class="navbar-brand-text">Everest Yoga & Pilates Institute</span>
+      </a>
+
+      <!-- Hamburger button for mobile -->
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#evyNav" aria-controls="evyNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="evyNav">
+        <ul class="navbar-nav ml-auto">
+          <!-- Home -->
+          <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+
+          <!-- About Us (dropdown) -->
+          <li class="nav-item dropdown">
+            <!-- Parent toggle keeps behaviour of opening the menu on click (not navigating).
+                 The actual "About Us" overview page is provided as a menu item below. -->
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              About Us
+            </a>
+            <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+              <!-- Extra explicit menu item linking to the standalone About page -->
+              <a class="dropdown-item" href="/about-us/">About Overview</a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="/who-we-are/">Who We Are</a>
+              <a class="dropdown-item" href="/founder/">Founder – Managing Director</a>
+              <a class="dropdown-item" href="/facilitators/">Facilitators</a>
+              <a class="dropdown-item" href="/centre-heads/">Centre Heads</a>
+              <a class="dropdown-item" href="/guest-faculty/">Guest Faculty</a>
+              <a class="dropdown-item" href="/our-studios/">Our Franchise Centres</a>
+              <a class="dropdown-item" href="/testimonials/">Testimonial</a>
+            </div>
+          </li>
+
+          <!-- Yoga (with submenu) -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="yogaDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              Yoga
+            </a>
+            <div class="dropdown-menu" aria-labelledby="yogaDropdown">
+              <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" id="fusionDropdown" role="button" aria-haspopup="true"
+                  aria-expanded="false">
+                  Fusion Yoga Teacher Training
+                </a>
+                <div class="dropdown-menu" aria-labelledby="fusionDropdown">
+                  <a class="dropdown-item" href="/200Hrs-Foundational-YTTC/">200 Hrs Foundational YTTC</a>
+                  <a class="dropdown-item" href="/500Hrs-Foundational-YTTC/">500 Hrs Professional YTTC</a>
+                  <a class="dropdown-item" href="/Air-Borne-Athletic-TT/">Air Borne Athletic TTC</a>
+                  <a class="dropdown-item" href="/Prenatal-Yoga-TT/">Prenatal Yoga TTC</a>
+                </div>
+              </div>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="/Group-Yoga-Class/">Group Yoga Class</a>
+              <a class="dropdown-item" href="/Kids-Yoga-Class/">Kids Yoga Class</a>
+              <a class="dropdown-item" href="/Therapy-Yoga-Class/">Therapy Yoga Class</a>
+              <a class="dropdown-item" href="/Private-Yoga-Class/">Private Yoga Class</a>
+            </div>
+          </li>
+
+          <!-- Pilates (with submenu) -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="pilatesDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              Pilates
+            </a>
+            <div class="dropdown-menu" aria-labelledby="pilatesDropdown">
+              <a class="dropdown-item" href="/Pilates-Fitness-Classes/">Pilates Fitness Classes</a>
+              <div class="dropdown-divider"></div>
+              <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#" id="pilatesTrainingDropdown" role="button"
+                  aria-haspopup="true" aria-expanded="false">
+                  Pilates Teacher Training
+                </a>
+                <div class="dropdown-menu" aria-labelledby="pilatesTrainingDropdown">
+                  <a class="dropdown-item" href="/200Hrs-Pilates-TT/">200 Hrs Pilates Teacher Training</a>
+                  <a class="dropdown-item" href="/500Hrs-Pilates-TT/">500 Hrs Pilates Teacher Training</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+
+          <li class="nav-item"><a class="nav-link" href="/store/">Store</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-light ml-lg-2" href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container wrap text-center">
+      <span class="eyebrow">Authentic • Compassionate • Certified</span>
+      <h1 class="text-white">Meet the Teachers Guiding Your Practice</h1>
+      <p class="lead mx-auto">Meet our experienced faculty of Yoga & Pilates - a dedicated team blending classical
+        knowledge with modern teaching methods to help you master both mind and movement.</p>
+
+      <a href="#team" class="btn btn-pill mt-3">Explore Our Team</a>
+    </div>
+  </header>
+
+  <!-- TOOLBAR -->
+  <section class="toolbar">
+    <div class="container">
+      <div class="card p-3 p-md-4">
+        <div class="row align-items-center">
+          <div class="col-lg-8 mb-3 mb-lg-0">
+            <div class="d-flex flex-wrap align-items-center">
+              <span class="mr-2 mb-2">Filter:</span>
+              <button class="chip mr-2 mb-2 active" data-filter="all">All</button>
+              <button class="chip mr-2 mb-2" data-filter="administrator">Administrators</button>
+              <button class="chip mr-2 mb-2" data-filter="yoga">Yoga</button>
+              <button class="chip mr-2 mb-2" data-filter="operations">Operations</button>
+              <button class="chip mr-2 mb-2" data-filter="pilates">Pilates</button>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <input id="search" type="search" class="search" placeholder="Search by name or role…" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRID -->
+  <main id="team" class="grid">
+    <div class="container">
+      <div class="row">
+
+        <!-- 1 - Sanjeev Tyagi -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="administrator" data-name="Sanjeev Tyagi"
+            data-title="Founder & Managing Director">
+            <div class="cover">
+              <img src="../img/facilities/founder.jpg" alt="Sanjeev Tyagi" loading="lazy" decoding="async" />
+              <span class="badge-role">Administrator</span>
+            </div>
+            <div class="body">
+              <h5>Sanjeev Tyagi</h5>
+              <div class="meta">Founder & Managing Director</div>
+              <p class="bio">Founder & Managing Director of Everest Yoga Institute. Holds B.Sc., BPED, MPED, and M.A Yoga. Experienced Registered Yoga Teacher (eRYT 200 hrs & 500 hrs – YA, USA). Yoga Alliance Continuing Education Provider (YACEP). International Yoga Coach and International Yoga Judge. Certified Pilates Teacher for all levels on Pilates Machines & Small Apparatus.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#"><i class="fa-brands fa-x-twitter"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 2 - Kavita Tyagi -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="administrator" data-name="Kavita Tyagi" data-title="Founder & Director">
+            <div class="cover">
+              <img src="/img/facilities/Kavita .PNG" alt="Kavita Tyagi" loading="lazy" decoding="async" />
+              <span class="badge-role">Administrator</span>
+            </div>
+            <div class="body">
+              <h5>Kavita Tyagi</h5>
+              <div class="meta">Founder & Managing Director</div>
+              <p class="bio">Founder & Director with over 25 years of experience in teaching, guidance, and counselling. Holds B.Sc, M.Sc and B.Ed Degree. YA USA Certified Professional Yoga Teacher (200 hrs & 500 hrs). YA USA Certified Prenatal Yoga Teacher. 500 Hours Certified Pilates Teacher for all levels on Pilates Machines & Small Appratus.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#"><i class="fa-brands fa-x-twitter"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 3 - PALAK SHARMA -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="operations" data-name="Palak Sharma" data-title="Executive Manager">
+            <div class="cover">
+              <img src="/img/facilities/PalakSharma.jpeg" alt="Palak Sharma" loading="lazy" decoding="async" />
+              <span class="badge-role">Operations</span>
+            </div>
+            <div class="body">
+              <h5>Palak Sharma</h5>
+              <div class="meta">Executive Manager</div>
+              <p class="bio">Holds Master Degree in Yoga. Internationally Certified Multistyle Yoga Teacher (500 hrs YA USA). Certified Prenatal Yoga Teacher. Certified Pilates Teacher for all levels on Pilates Machines & Small Appratus. Certified Aerial & Bungee Yoga Teacher (Level 1). National & State Level Gold Medalist in Yoga
+.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4 - Arya Tyagi -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="operations" data-name="Arya Tyagi" data-title="Sales Head">
+            <div class="cover">
+              <img src="/img/facilities/Arya-Tyagi.jpeg" alt="Arya Tyagi" loading="lazy" decoding="async" />
+              <span class="badge-role">Operations</span>
+            </div>
+            <div class="body">
+              <h5>Arya Tyagi</h5>
+              <div class="meta">Sales Head</div>
+              <p class="bio">Certified Mat-1 & Reformer-1 Pilates Teacher. Internationally Certified Multistyle Yoga Teacher Yogacharya & Therapist. Master in Yogic Science. Internationally Certified Professional Multi-Style Yoga Teacher (YA USA). 2 years experience in Raymond as Sales Manager. 1 year experience in FirstCry as Store Manager. 1 year experience in BADA BUSINESS as Sales Executive.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- SANYA NAGPAL -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="operations" data-name="Sanya Nagpal" data-title="Admission & Operations Incharge">
+            <div class="cover">
+              <img src="/img/facilities/Sanya-Nagpal.jpeg" alt="Sanya Nagpal" loading="lazy" decoding="async" />
+              <span class="badge-role">Operations</span>
+            </div>
+            <div class="body">
+              <h5>Sanya Nagpal</h5>
+              <div class="meta">Admission & Operations Incharge</div>
+              <p class="bio">Internationally Certified Multistyle Yoga Teacher (500 hrs YA USA). Certified Prenatal Yoga Teacher. Certified 500 hrs Pilates Teacher for all levels on Pilates Machines & Small Appratus. Holds Bachelor degree in Business Administration. Pursuing Master in Yoga. National & State Level Yoga Player. State Level Handball Player- Silver Medalist.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- SHIVAM MALIK -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="yoga" data-name="Shivam Malik" data-title="Pilates Head & Yoga Teacher">
+            <div class="cover">
+              <img src="/img/facilities/Shivam-Malik.jpeg" alt="Shivam Malik" loading="lazy" decoding="async" />
+              <span class="badge-role">Yoga & Pilates Teacher</span>
+            </div>
+            <div class="body">
+              <h5>Shivam Malik</h5>
+              <div class="meta">Pilates Head & Yoga Teacher</div>
+              <p class="bio">Certified & Experienced 500hrs Pilates Teacher for all levels on mat, pilates machines & small appratus. Internationally Certified Multistyle Yoga Teacher (500 hrs YA USA). Internationally Certified Prenatal Yoga Teacher. Holds Masters degree in Yoga. International & National Level Gold Medalist in Traditional & Artistic Yoga Championships.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 9 - Kritika Sharma -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="yoga" data-name="Kritika Sharma" data-title="Yoga & Pilates Teacher">
+            <div class="cover">
+              <img src="/img/facilities/KritikaSharma.jpeg" alt="Kritika Sharma" loading="lazy" decoding="async" />
+              <span class="badge-role">Yoga & Pilates Teacher</span>
+            </div>
+            <div class="body">
+              <h5>Kritika Sharma</h5>
+              <div class="meta">Yoga & Pilates Teacher</div>
+              <p class="bio">Internationally Certified Advanced Level Yoga Trainer for Ashtanga & Hatha Yoga, Acro Yoga, Kids Yoga (500 hrs YA USA). Internationally Certified Prenatal Yoga Teacher. Certified 200hrs Pilates Teacher for all levels on Pilates Machines & Small Equipments. Holds Masters Degree In Yoga. International Level Yoga Champion. National Level Yoga Player.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+
+        <!-- 13 - Shiv Kumar -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="yoga" data-name="Shiv Kumar" data-title="Yoga & Pilates Teacher">
+            <div class="cover">
+              <img src="/img/facilities/ShivKumar.jpeg" alt="Shiv Kumar" loading="lazy" decoding="async" />
+              <span class="badge-role">Yoga & Pilates Teacher</span>
+            </div>
+            <div class="body">
+              <h5>Shiv Kumar</h5>
+              <div class="meta">Yoga & Pilates Teacher</div>
+              <p class="bio">Internationally Certified Multistyle Yoga Teacher (200 hrs & 500hrs YA USA). Certified & Experienced Therapeutic Yoga Teacher. Certified 200hrs Pilates Teacher for all levels on Pilates Machines & Small Appratus. Holds Master Degree in Yoga. National Level Gold Medalist in Yogasana</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 3 - Ruchi Gupta -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="administrator" data-name="Ruchi Gupta"
+            data-title="Administration Staff">
+            <div class="cover">
+              <img src="/img/facilities/ruchi-gupta.jpeg" alt="Ruchi Gupta" loading="lazy" decoding="async" />
+              <span class="badge-role">Administration Staff</span>
+            </div>
+            <div class="body">
+              <h5>Ruchi Gupta</h5>
+              <div class="meta">Yoga Teacher</div>
+              <p class="bio">Internationally Certified Multistyle Yoga Teacher (500 hrs YA USA). Internationally Certified Prenatal Yoga Teacher. Anatomy & Physiology Teacher. Certified in Aerial Yoga (level 1) & Bungee Yoga (level 1). Holds Bachelor degree in Science (B.Sc) & Bachelor Degree in Education (B.Ed).</p>
+
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 10 - Atul Ratur -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="yoga" data-name="Atul Raturi" data-title="Yoga & Pilates Teacher">
+            <div class="cover">
+              <img src="/img/facilities/Atul-Raturi.jpeg" alt="Atul Raturi" loading="lazy" decoding="async" />
+              <span class="badge-role">Yoga & Pilates Teacher</span>
+            </div>
+            <div class="body">
+              <h5>Atul Raturi</h5>
+              <div class="meta">Yoga & Pilates Teacher</div>
+              <p class="bio">Vedic Sahitya & Mantra Shastri, Raj Yoga Teacher. Certified 200hrs Pilates Teacher for all levels on Mat, Pilates Machines & Small Appratus. Bachelor in Sahitya Sanskrit & Vedic Paath (Shukla Yajurveda). Master in Yogic Science. Internationally Certified Multistyle Yoga Teacher (500 hrs YA USA).</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 18 - Supreet Kaur -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="pilates" data-name="Supreet Kaur" data-title="Pilates Teacher">
+            <div class="cover">
+              <img src="/img/facilities/SupreetKaur.jpeg" alt="Supreet Kaur" loading="lazy" decoding="async" />
+              <span class="badge-role">Yoga & Pilates Teacher</span>
+            </div>
+            <div class="body">
+              <h5>Supreet Kaur</h5>
+              <div class="meta">Yoga & Pilates Teacher</div>
+              <p class="bio">Certified 500hrs Pilates Teacher for all levels on mat, pilates machines & small appratus. Internationally Certified Multistyle Yoga Teacher (500hrs YA USA). Internationally Certified Prenatal Yoga Teacher. Holds Master degree in Yoga. Gold Medalist in National & State Level Yogasana Championships.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 17 - Sapna Gupta -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="pilates" data-name="Sapna Gupta" data-title="Yoga & Pilates Teacher">
+            <div class="cover">
+              <img src="/img/facilities/SapnaGupta.jpeg" alt="Sapna Gupta" loading="lazy" decoding="async" />
+              <span class="badge-role">Yoga & Pilates Teacher</span>
+            </div>
+            <div class="body">
+              <h5>Sapna Gupta</h5>
+              <div class="meta">Yoga & Pilates Teacher</div>
+              <p class="bio">Certified 500hrs Pilates Teacher for all levels on mat, pilates machines & small appratus. Internationally Certified Multistyle Yoga Teacher (500hrs YA USA). Certified in Aerial Yoga Level-1 & Bungee Yoga Level-1. Holds MBA in Fashion Designing. Professional Visual Artist, Reiki Healer. PG Diploma in Art Therapy.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+
+        <!-- DEEKSHIKA MALIK (Now Ms Deekshika) -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="yoga" data-name="Ms Deekshika" data-title="Yoga & Pilates Teacher">
+            <div class="cover">
+              <img src="/img/facilities/DEEKSHIKA.jpeg" alt="Ms Deekshika" loading="lazy" decoding="async" />
+              <span class="badge-role">Yoga & Pilates Teacher</span>
+            </div>
+            <div class="body">
+              <h5>Ms Deekshika</h5>
+              <div class="meta">Yoga & Pilates Teacher</div>
+              <p class="bio">Internationally Certified Multistyle Yoga Teacher (500 hrs YA USA). Internationally Certified Prenatal Yoga Teacher.
+                Certified 200hrs Pilates Teacher for all levels on mat, pilates equipments & small appratus. Holds Master degree in Yoga & Home Science. Certified in Aerial Yoga (Level 1) & Bungee Yoga (Level 1). State & National Level Gold Medalist in Yogasana Championship.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 14 - Anshul Kataria -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="yoga" data-name="Anshul Kataria" data-title="Yoga Teacher">
+            <div class="cover">
+              <img src="/img/facilities/Anshul-Kataria.jpeg" alt="Anshul Kataria" loading="lazy" decoding="async" />
+              <span class="badge-role">Yoga</span>
+            </div>
+            <div class="body">
+              <h5>Anshul Kataria</h5>
+              <div class="meta">Yoga Teacher</div>
+              <p class="bio">Internationally Certified Multistyle Yoga Teacher  (500 hrs YA USA). Certified Laughter Yoga Teacher. Certified in Aerial Yoga (level 1) & Bungee Yoga (level 1). Holds Bachelor degree in Yoga. National Level Gold Medalist in Artistic Yogasana.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- MUSKAN -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="yoga" data-name="Ms Muskan" data-title="Yoga Teacher">
+            <div class="cover">
+              <img src="/img/facilities/Ms-Muskan.jpeg" alt="Ms Muskan" loading="lazy" decoding="async" />
+              <span class="badge-role">Yoga</span>
+            </div>
+            <div class="body">
+              <h5>Ms Muskan</h5>
+              <div class="meta">Yoga Teacher</div>
+              <p class="bio">Internationally Certified Multistyle Yoga Teacher (500 Hrs YA USA). Certified in Aerial Yoga (level 1) & Bungee Yoga (level 1). Holds Bachelor degree in Arts. NCC Cadet with A Grade in A & C Certificates.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- RAHUL KUMAR -->
+        <!-- <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="yoga" data-name="Rahul Kumar" data-title="Yoga Teacher">
+            <div class="cover">
+              <img src="../img/RAHUL.jpg" alt="Rahul Kumar" loading="lazy" decoding="async" />
+              <span class="badge-role">Yoga</span>
+            </div>
+            <div class="body">
+              <h5>Rahul Kumar</h5>
+              <div class="meta">Yoga Teacher</div>
+              <p class="bio">
+                Internationally Certified Multistyle Yoga Teacher (500 hrs YA USA). Certified in  Aerial Yoga Teacher (level 1) & Bungee Yoga (level 1). Silver Medalist in Everest's In-House Traditional Yogasana Championship.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                   <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div> -->
+
+        <!-- PARDEEP KUMAR -->
+        <!-- <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="operations" data-name="Pardeep Kumar"
+            data-title="Administrative Coordinator">
+            <div class="cover">
+              <img src="/img/facilities/PARDEEP KUMAR.jpg" alt="Pardeep Kumar" loading="lazy" decoding="async" />
+              <span class="badge-role">Operations</span>
+            </div>
+            <div class="body">
+              <h5>Pardeep Kumar</h5>
+              <div class="meta">Social Media Handler</div>
+              <p class="bio">Graduate in Humanities form LPU, Jalandhar.
+                Certified in Digital Film Making, VFX, Social Media Marketing.
+
+                National Winner- Punjab Animation Award for Video Editing 2025.
+
+                3 times Gold Medalist in Graphics Design.</p>
+              <div class="d-flex align-items-center justify-content-between">
+               <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div> -->
+
+        <!-- VAISHNAVI KUKRETI -->
+        <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="operations" data-name="Vaishnavi Kukreti"
+            data-title="Student Services Coordinator">
+            <div class="cover">
+              <img src="/img/facilities/Vaishnavi-Kukreti.jpeg" alt="Vaishnavi Kukreti" loading="lazy" decoding="async" />
+              <span class="badge-role">Operations</span>
+            </div>
+            <div class="body">
+              <h5>Vaishnavi Kukreti</h5>
+              <div class="meta">Front Desk Officer</div>
+              <p class="bio">Graduated with a Bachelor of Commerce (B.Com). Supports the operations team with
+                administrative and organizational tasks.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                  <!-- <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a> -->
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 12 - Harleen Kaur -->
+        <!-- <div class="col-md-6 col-lg-4 mb-4 reveal">
+          <article class="teacher" data-role="yoga" data-name="Harleen Kaur" data-title="Yoga Instructor">
+            <div class="cover">
+              <img src="/img/facilities/harleen.jpg" alt="Harleen Kaur" loading="lazy" decoding="async" />
+              <span class="badge-role">Yoga</span>
+            </div>
+            <div class="body">
+              <h5>Harleen Kaur</h5>
+              <div class="meta">Senior Yoga Teacher</div>
+              <p class="bio">Multistyle Yoga Teacher, Prenatal Yoga Teacher, State Level Bhangra Champion. Master in
+                Business Administration. Marketing & HR. Internationally Certified Professional Yoga Teacher (YA USA).
+                Certified Prenatal Yoga Teacher.</p>
+
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="social">
+                   <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a> 
+                </div>
+                <button class="btn btn-sm btn-pill" data-modal="profile">View Profile</button>
+              </div>
+            </div>
+          </article>
+        </div>
+         -->
+      </div>
+    </div>
+  </main>
+
+  <!-- CONTACT CTA -->
+  <section id="contact" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-3" style="font-family:'Playfair Display',serif; font-weight:700;">Ready to learn with us?</h2>
+      <p class="text-muted mb-4 mx-auto" style="max-width:680px">
+        Join classes, workshops or teacher training led by this team. Start where you are—our teachers will meet you
+        there.
+      </p>
+      <a href="/200Hrs-Foundational-YTTC/" class="btn btn-pill">Explore Programs</a>
+    </div>
+  </section>
+
+  <!-- Profile Modal -->
+  <div class="modal fade" id="profileModal" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content" style="border-radius:16px">
+        <div class="modal-header border-0">
+          <h5 class="modal-title" id="profileName">Teacher Name</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body pt-0 text-center">
+          <img class="profile-img rounded-circle mb-3" src="" alt="Profile image" />
+          <p class="text-success font-weight-bold mb-2" id="profileTitle">Title</p>
+          <p class="text-muted mb-0 text-left" id="profileBio">Full bio will appear here from stored data.</p>
+        </div>
+        <div class="modal-footer border-0 justify-content-center">
+          <button type="button" class="btn btn-pill" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER (global styles) -->
+  <footer class="footer-evy">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="logo mb-2">
+             Everest Yoga & Pilates Institute
+          </div>
+          <p class="text-muted mb-3" style="max-width:420px">
+            Authentic Yoga Education blending traditional wisdom with modern pedagogy, Pilates Education & Professional
+            Training, Premium Equipments
+          </p>
+          <div class="social">
+            <a aria-label="Instagram" href="https://www.instagram.com/everestyogapilatesinstitute/" target="_blank"
+              rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+            <a aria-label="YouTube" href="https://www.youtube.com/@everestyogapilatesinstitute/videos" target="_blank"
+              rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+            <a aria-label="Facebook" href="https://www.facebook.com/EverestyogaPilatesinstitute/" target="_blank"
+              rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+            <a aria-label="LinkedIn" href="https://www.linkedin.com/company/everest-yoga-institute/about/"
+              target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="/">Home</a></li>
+            <li><a href="/contact-us/">Enquiry</a></li>
+            <li><a href="/who-we-are/">Who We Are</a></li>
+            <li><a href="/centre-heads/">Centre Heads</a></li>
+            <li><a href="/guest-faculty/">Guest Faculty</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6>Programs</h6>
+          <ul class="list-unstyled">
+            <li><a href="/Group-Yoga-Class/">Yoga</a></li>
+            <li><a href="/200Hrs-Pilates-TT/">Pilates Training</a></li>
+            <li><a href="/200Hrs-Foundational-YTTC/">YTTC 200</a></li>
+            <li><a href="/500Hrs-Foundational-YTTC/">YTTC 500</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6>Contact</h6>
+          <p class="mb-1"><i class="fa-solid fa-location-dot"></i> Ludhiana, Punjab, India</p>
+          <p class="mb-1"><i class="fa-solid fa-phone"></i> <a href="tel:+919501934392">+91 9501-9 34-392</a></p>
+          <p class="mb-1"><i class="fa-solid fa-phone"></i> <a href="tel:+919501934391">+91 9501-934-391</a></p>
+          <p class="mb-3 d-flex align-items-center"><i class="fa-solid fa-envelope mr-2"></i> <a
+              href="mailto:yogainstituteeverest@gmail.com">yogainstituteeverest@gmail.com</a></p>
+
+
+        </div>
+      </div>
+
+      <div class="bottom py-3 mt-2 text-center">
+        <small>© 2025 Everest Yoga & Pilates Institute, LLC. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB (global styles) -->
+  <a class="whatsapp-fab" href="https://wa.me/919501934391" target="_blank" rel="noopener"
+    aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp" style="font-size:1.4rem"></i>
+  </a>
+
+  <!-- Global scripts -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Page-specific JS -->
+  <script src="../js/effect.js"></script>
+  <script src="../js/home.js"></script>
+
+</body>
+
+</html>

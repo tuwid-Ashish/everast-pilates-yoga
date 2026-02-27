@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Everest Yoga & Pilates Institute</title>
+  <!-- Bootstrap 4.5 CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Global site styles -->
+  <link rel="stylesheet" href="/css/global.css">
+  <!-- Page-specific styles -->
+  <link rel="stylesheet" href="/css/home.css">
+  <link rel="shortcut icon" href="/img/Everest-Yoga-logo.png" type="image/x-icon">
+</head>
+
+<body>
+
+  <!-- NAVBAR (copied from founder/index.html) -->
+  <nav class="navbar navbar-expand-lg navbar-light navbar-evy">
+    <div class="container">
+      <!-- Brand with logo -->
+      <a class="navbar-brand d-flex" href="/">
+        <img src="/img/Everest-Yoga-logo.png" alt="Everest Yoga Logo" class="navbar-logo">
+        <span class="navbar-brand-text">Everest Yoga & Pilates Institute</span>
+      </a>
+
+      <!-- Hamburger button for mobile -->
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#evyNav" aria-controls="evyNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="evyNav">
+        <ul class="navbar-nav ml-auto">
+          <!-- Home -->
+          <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+
+          <!-- About Us (dropdown) -->
+          <li class="nav-item dropdown">
+            <!-- Parent toggle keeps behaviour of opening the menu on click (not navigating).
+                 The actual "About Us" overview page is provided as a menu item below. -->
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              About Us
+            </a>
+            <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+              <!-- Extra explicit menu item linking to the standalone About page -->
+              <a class="dropdown-item" href="/about-us/">About Overview</a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="/who-we-are/">Who We Are</a>
+              <a class="dropdown-item" href="/founder/">Founder – Managing Director</a>
+              <a class="dropdown-item" href="/facilitators/">Facilitators</a>
+              <a class="dropdown-item" href="/centre-heads/">Centre Heads</a>
+              <a class="dropdown-item" href="/guest-faculty/">Guest Faculty</a>
+              <a class="dropdown-item" href="/our-studios/">Our Franchise Centres</a>
+              <a class="dropdown-item" href="/testimonials/">Testimonial</a>
+            </div>
+          </li>
+
+          <!-- Yoga (with submenu) -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="yogaDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              Yoga
+            </a>
+            <div class="dropdown-menu" aria-labelledby="yogaDropdown">
+              <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#" id="fusionDropdown" role="button" aria-haspopup="true"
+                  aria-expanded="false">
+                  Fusion Yoga Teacher Training
+                </a>
+                <div class="dropdown-menu" aria-labelledby="fusionDropdown">
+                  <a class="dropdown-item" href="/200Hrs-Foundational-YTTC/">200 Hrs Foundational YTTC</a>
+                  <a class="dropdown-item" href="/500Hrs-Foundational-YTTC/">500 Hrs Professional YTTC</a>
+                  <a class="dropdown-item" href="/Air-Borne-Athletic-TT/">Air Borne Athletic TTC</a>
+                  <a class="dropdown-item" href="/Prenatal-Yoga-TT/">Prenatal Yoga TTC</a>
+                </div>
+              </div>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="/Group-Yoga-Class/">Group Yoga Class</a>
+              <a class="dropdown-item" href="/Kids-Yoga-Class/">Kids Yoga Class</a>
+              <a class="dropdown-item" href="/Therapy-Yoga-Class/">Therapy Yoga Class</a>
+              <a class="dropdown-item" href="/Private-Yoga-Class/">Private Yoga Class</a>
+            </div>
+          </li>
+
+          <!-- Pilates (with submenu) -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="pilatesDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              Pilates
+            </a>
+            <div class="dropdown-menu" aria-labelledby="pilatesDropdown">
+              <a class="dropdown-item" href="/Pilates-Fitness-Classes/">Pilates Fitness Classes</a>
+              <div class="dropdown-divider"></div>
+              <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#" id="pilatesTrainingDropdown" role="button"
+                  aria-haspopup="true" aria-expanded="false">
+                  Pilates Teacher Training
+                </a>
+                <div class="dropdown-menu" aria-labelledby="pilatesTrainingDropdown">
+                  <a class="dropdown-item" href="/200Hrs-Pilates-TT/">200 Hrs Pilates Teacher Training</a>
+                  <a class="dropdown-item" href="/500Hrs-Pilates-TT/">500 Hrs Pilates Teacher Training</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+
+          <li class="nav-item"><a class="nav-link" href="/store/">Store</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-light ml-lg-2" href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- MAIN CONTENT -->
+  <main id="home">
+    <!-- 1. HERO -->
+    <section class="section-hero hero-home reveal" data-reveal style="background-image: url('/img/bg-one.jpg')">
+      <!-- Background image overlay -->
+      <div class="hero-bg-overlay"></div>
+
+      <div class="container">
+        <div class="hero-content text-center">
+          <!-- Institute Name -->
+          <h1 class="hero-title">Everest Yoga & Pilates Institute</h1>
+
+          <!-- location -->
+          <p class="hero-description mb-2" style="text-transform: capitalize; font-size: 1.1rem; opacity: 0.95;">
+            <i class="fas fa-map-marker-alt mr-2"></i>Ludhiana, Punjab, India
+          </p>
+          <p class="hero-description mt-3" style="text-transform: capitalize;">
+            Transform your life through authentic yoga and pilates education. Professional training, holistic wellness,
+            and premium equipment - all under one roof.
+          </p>
+
+          <!-- Quick Access Cards -->
+          <div class="row hero-cards justify-content-center mt-5">
+            <!-- Pilates Card -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+              <a href="/Pilates-Fitness-Classes/" class="hero-card" aria-label="Explore Pilates Programs">
+                <div class="hero-card-icon">
+                  <i class="fas fa-dumbbell"></i>
+                </div>
+                <h3 class="hero-card-title">Pilates</h3>
+                <p class="hero-card-text">Fitness & Teacher Training</p>
+              </a>
+            </div>
+
+            <!-- Yoga Card -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+              <a href="/Group-Yoga-Class/" class="hero-card" aria-label="Explore Yoga Programs">
+                <div class="hero-card-icon">
+                  <i class="fas fa-spa"></i>
+                </div>
+                <h3 class="hero-card-title">Yoga</h3>
+                <p class="hero-card-text">Classes & Certifications</p>
+              </a>
+            </div>
+
+            <!-- Store Card -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+              <a href="/store/" class="hero-card" aria-label="Visit our Store">
+                <div class="hero-card-icon">
+                  <i class="fas fa-shopping-bag"></i>
+                </div>
+                <h3 class="hero-card-title">Store</h3>
+                <p class="hero-card-text">Equipment & Props</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 2. ABOUT SNAPSHOT -->
+    <section class="section-pad section-about reveal" data-reveal>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7 col-md-7">
+            <h2>About Everest Yoga & Pilates Institute</h2>
+            <p class="mb-3">Everest Yoga & Pilates Institute blends traditional wisdom with modern, evidence-based
+              yoga & pilates instruction. Our approach supports rehabilitation, fitness, and professional teacher training
+              across programs crafted for all ages.</p>
+
+            <div class="mb-3">
+              <span class="chip">11+ Years of Training</span>
+              <span class="chip">International Certifications</span>
+              <span class="chip">5000+ Graduates</span>
+            </div>
+
+            <a href="/about-us/" class="btn btn-pill mt-3" aria-label="Read more about the institute">Read More →</a>
+          </div>
+          <div class="col-lg-5 col-md-5">
+            <img src="https://images.pexels.com/photos/8436402/pexels-photo-8436402.jpeg" alt="Pilates studio" class="img-fluid rounded img-framed">
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <!-- 4. PILATES TEACHER TRAINING (PRIMARY) -->
+    <section class="section-ptt section-split section-pad reveal" data-reveal>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7 col-md-7">
+            <h2>Become a Certified Pilates Teacher</h2>
+            <p class="mb-3">Structured pathways for instructors: our 200Hrs foundational course builds core teaching
+              skills and anatomy knowledge; the 500Hrs advanced pathway deepens clinical applications and specialty
+              methods. Graduates receive internationally recognised certifications applicable for studio and clinical
+              settings.</p>
+
+            <p>
+              <a href="/200Hrs-Pilates-TT/" class="btn btn-pill mr-2"
+                aria-label="View 200 hour Pilates teacher training">View 200Hrs</a>
+              <a href="/500Hrs-Pilates-TT/" class="btn btn-outline-primary"
+                aria-label="View 500 hour Pilates teacher training">View 500Hrs</a>
+            </p>
+          </div>
+
+          <div class="col-lg-5 col-md-5">
+            <div class="media-framed">
+              <img src="/img/indian-pilates2.jpeg" alt="Pilates reformer training"
+                class="img-fluid img-framed">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 3. WHY PILATES (USPs) -->
+    <section class="section-why-pilates section-pad reveal" data-reveal>
+      <div class="container text-center">
+        <h2>Why Choose Pilates at Everest</h2>
+        <p class="text-muted mb-4">Thoughtfully designed programs that balance rehabilitation, strength and lifelong
+          mobility.</p>
+
+        <div class="row">
+          <div class="col-md-3 mb-4">
+            <div class="card h-100 border-0 text-center">
+              <div class="card-body">
+                <div class="icon mb-3"><i class="fa-solid fa-heart-pulse"></i></div>
+                <h5>Rehab & Recovery</h5>
+                <p class="small mb-0">Clinically-informed protocols for safe recovery.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 mb-4">
+            <div class="card h-100 border-0 text-center">
+              <div class="card-body">
+                <div class="icon mb-3"><i class="fa-solid fa-bolt"></i></div>
+                <h5>Strength & Performance</h5>
+                <p class="small mb-0">Build functional strength and movement efficiency.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 mb-4">
+            <div class="card h-100 border-0 text-center">
+              <div class="card-body">
+                <div class="icon mb-3"><i class="fa-solid fa-users"></i></div>
+                <h5>All Ages & Levels</h5>
+                <p class="small mb-0">Programs for kids, adults, elderly and prenatal trainess.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 mb-4">
+            <div class="card h-100 border-0 text-center">
+              <div class="card-body">
+                <div class="icon mb-3"><i class="fa-solid fa-award"></i></div>
+                <h5>Certified Instructors</h5>
+                <p class="small mb-0">Internationally recognized certification and high teaching standards.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PILATES FITNESS CLASSES (PRIMARY) -->
+    <section class="section-pfc section-pad reveal" data-reveal>
+      <div class="container">
+        <h2 class="text-center mb-4">Pilates Fitness for Everyone</h2>
+
+        <div class="row">
+          <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <img loading="lazy" src="/img/indian-pilates4.png" class="card-img-top" alt="Group classes">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Group Classes</h5>
+                <p class="card-text small">Energetic studio sessions designed for progressive improvement.</p>
+                <a href="/Pilates-Fitness-Classes/" class="stretched-link" aria-label="Enroll in group classes"></a>
+                <a class="btn btn-outline-primary mt-auto" href="/Pilates-Fitness-Classes/">Enroll</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <img loading="lazy" src="https://i.pinimg.com/736x/0a/54/dc/0a54dc108bf58d93ed60a2c137b9be16.jpg" class="card-img-top" alt="Personal training">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Personal Training</h5>
+                <p class="card-text small">One-on-one coaching tailored to your goals.</p>
+                <a href="/Pilates-Fitness-Classes/" class="stretched-link" aria-label="Enroll in personal training"></a>
+                <a class="btn btn-outline-primary mt-auto" href="/Pilates-Fitness-Classes/">Enroll</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <img loading="lazy" src="/img/TherapyRehab.jpeg" class="card-img-top" alt="Therapy and rehab">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Therapy / Rehab</h5>
+                <p class="card-text small">Clinical programs focused on safe rehabilitation.</p>
+                <a href="/Therapy-Yoga-Class/" class="stretched-link"
+                  aria-label="Enroll in therapy or rehab classes"></a>
+                <a class="btn btn-outline-primary mt-auto" href="/Pilates-Fitness-Classes/">Enroll</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- <div class="col-md-6 col-lg-3 mb-4">
+            <div class="card h-100">
+              <img loading="lazy" src="/img/Prenatal Pilates.jpg" class="card-img-top" alt="Prenatal Pilates">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Prenatal Pilates</h5>
+                <p class="card-text small">Safe, specialist-led sessions for pregnancy and postpartum.</p>
+                <a href="/Pilates-Fitness-Classes/" class="stretched-link" aria-label="Enroll in prenatal Pilates"></a>
+                <a class="btn btn-outline-primary mt-auto" href="/Pilates-Fitness-Classes/">Enroll</a>
+              </div>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PILATES TEACHER TRAINING (PRIMARY) -->
+    <section class="tt-primary py-5 reveal" data-reveal>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <h2>Yoga Teacher Training</h2>
+            <p>Become a certified instructor with our hands-on teacher training courses.</p>
+            <p>
+              <a href="/200Hrs-Foundational-YTTC/" class="btn btn-pill btn-secondary mr-2">200 Hrs</a>
+              <a href="/500Hrs-Foundational-YTTC/" class="btn btn-pill btn-secondary">500 Hrs</a>
+              <a href="/Prenatal-Yoga-TT/" class="btn btn-pill btn-secondary">Prenatal-Yoga</a>
+            </p>
+          </div>
+          <div class="col-lg-5 d-none d-lg-block">
+            <img src="/img/group-yoga.jpeg" alt="Teacher training" class="img-fluid rounded shadow-sm">
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 6. YOGA PROGRAMS (SECONDARY) -->
+    <section class="yoga-programs py-5 reveal" data-reveal>
+      <div class="container">
+        <h2 class="text-center mb-4">Yoga Programs</h2>
+        <div class="row">
+          <div class="col-md-3 mb-3">
+            <div class="card h-100 text-center">
+              <div class="card-body">
+                <h5>Kids Yoga</h5>
+                <a href="/Kids-Yoga-Class/" class="stretched-link"></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card h-100 text-center">
+              <div class="card-body">
+                <h5>Group Yoga</h5>
+                <a href="/Group-Yoga-Class/" class="stretched-link"></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card h-100 text-center">
+              <div class="card-body">
+                <h5>Private Yoga</h5>
+                <a href="/Private-Yoga-Class/" class="stretched-link"></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card h-100 text-center">
+              <div class="card-body">
+                <h5>Therapy Yoga</h5>
+                <a href="/Therapy-Yoga-Class/" class="stretched-link"></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-5 text-center">
+          <h4 class="mb-4">Fusion Yoga Teacher Training Programs</h4>
+          <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-3 mb-3">
+              <a href="/200Hrs-Foundational-YTTC/" class="card h-100 text-decoration-none hover-lift">
+                <div class="card-body text-center py-4">
+                  <div class="icon mb-2" style="font-size: 2rem; color: var(--leaf);"><i class="fa-solid fa-graduation-cap"></i></div>
+                  <h5 class="card-title mb-0">200 Hrs</h5>
+                  <p class="small text-muted mb-0">Foundational Yoga Teacher Training Programs</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-3">
+              <a href="/500Hrs-Foundational-YTTC/" class="card h-100 text-decoration-none hover-lift">
+                <div class="card-body text-center py-4">
+                  <div class="icon mb-2" style="font-size: 2rem; color: var(--leaf);"><i class="fa-solid fa-award"></i></div>
+                  <h5 class="card-title mb-0">500 Hrs</h5>
+                  <p class="small text-muted mb-0">Professional Yoga Teacher Training Programs</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-3">
+              <a href="/Prenatal-Yoga-TT/" class="card h-100 text-decoration-none hover-lift">
+                <div class="card-body text-center py-4">
+                  <div class="icon mb-2" style="font-size: 2rem; color: var(--leaf);"><i class="fa-solid fa-heart"></i></div>
+                  <h5 class="card-title mb-0">Prenatal</h5>
+                  <p class="small text-muted mb-0">Yoga Teacher Training</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-3">
+              <a href="/Air-Borne-Athletic-TT/" class="card h-100 text-decoration-none hover-lift">
+                <div class="card-body text-center py-4">
+                  <div class="icon mb-2" style="font-size: 2rem; color: var(--leaf);"><i class="fa-solid fa-person-running"></i></div>
+                  <h5 class="card-title mb-0">Air Borne</h5>
+                  <p class="small text-muted mb-0">Athletic TTC</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+        <!-- 7. COMMUNITY & INTERNSHIP -->
+    <section class="section-community-internship section-pad reveal" data-reveal>
+      <div class="pattern-band">
+      <div class="container">
+        <div class="row">
+        <div class="col-lg-6 mb-3">
+          <div class="card community-card h-100">
+          <div class="card-body">
+            <h4 class="card-title">Community Service <i class="fa-solid fa-hands-holding-circle"></i></h4>
+            <div class="icon mb-3"></div>
+            <p class="card-text">Teaching Yoga, Touching Lives — our outreach programs bring free and subsidised
+            classes to schools, shelters and community centres, supporting wellbeing across demographics.</p>
+          </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 mb-3">
+          <div class="card internship-card h-100">
+          <div class="card-body">
+            <h4 class="card-title">Internship Opportunities<i class=" m-2 fa-solid fa-briefcase"></i></h4>
+            <p class="card-text">Structured internships for aspiring instructors: teaching practice, clinic
+            rotations and admin experience to prepare you for studio life.</p>
+            <p class="mt-3 mb-0"><strong>Note:</strong> 80% attendance compulsory for certification and placement
+            consideration.</p>
+          </div>
+          </div>
+        </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- 8. PILATES MACHINES MINI-SHOWCASE -->
+    <section class="section-machines section-pad reveal" data-reveal>
+      <div class="container position-relative">
+        <a href="/store/" class="small-link float-right" aria-label="Visit store">Store</a>
+        <h2 class="text-center mb-4">Pilates Machines</h2>
+
+        <div class="row">
+          <!-- 6 machine cards: 3 columns at lg (col-lg-4) -> two rows; single col on xs -->
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <div class="ratio ratio-4x3">
+                <img loading="lazy" src="/img/store/Pilates_Reformer.png" class="card-img-top" alt="Reformer">
+              </div>
+              <div class="card-body">
+                <h6>Reformer</h6>
+                <p class="small">Compact studio reformer - adjustable springs.</p>
+                <a href="/store/" class="btn btn-sm btn-outline-primary">Enquire</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <div class="ratio ratio-4x3">
+                <img loading="lazy" src="/img/store/cadillac.png" class="card-img-top" alt="Cadillac">
+              </div>
+              <div class="card-body">
+                <h6>Cadillac</h6>
+                <p class="small">Full tower system for advanced training.</p>
+                <a href="/store/" class="btn btn-sm btn-outline-primary">Enquire</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <div class="ratio ratio-4x3">
+                <img loading="lazy" src="/img/store/wunda-chair.png" class="card-img-top" alt="Wunda Chair">
+              </div>
+              <div class="card-body">
+                <h6>Wunda Chair</h6>
+                <p class="small">Small footprint, powerful resistance training.</p>
+                <a href="/store/" class="btn btn-sm btn-outline-primary">Enquire</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <div class="ratio ratio-4x3">
+                <img loading="lazy" src="/img/store/ladder-barrel.png" class="card-img-top" alt="Ladder Barrel">
+              </div>
+              <div class="card-body">
+                <h6>Ladder Barrel</h6>
+                <p class="small">Supportive prop for mobility and stretching.</p>
+                <a href="/store/" class="btn btn-sm btn-outline-primary">Enquire</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <div class="ratio ratio-4x3">
+                <img loading="lazy" src="/img/store/spine-corrector.png" class="card-img-top" alt="Spine Corrector">
+              </div>
+              <div class="card-body">
+                <h6>Spine Corrector</h6>
+                <p class="small">Tool for targeted spinal mobilization.</p>
+                <a href="/store/" class="btn btn-sm btn-outline-primary">Enquire</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <div class="card h-100">
+              <div class="ratio ratio-4x3">
+                <img loading="lazy" src="/img/store/foldable-reformer.png" class="card-img-top" alt="Foldable Reformer">
+              </div>
+              <div class="card-body">
+                <h6>Foldable Reformer</h6>
+                <p class="small">Portable reformer for small spaces.</p>
+                <a href="/store/" class="btn btn-sm btn-outline-primary">Enquire</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. TESTIMONIALS -->
+    <section class="section-testimonials section-pad reveal" data-reveal>
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="mb-0 text-center">What Our Students Say</h2>
+          <div>
+            <button class="btn btn-sm btn-light mr-2" id="testi-prev" aria-label="Previous testimonial">◀</button>
+            <button class="btn btn-sm btn-light" id="testi-next" aria-label="Next testimonial">▶</button>
+          </div>
+        </div>
+
+        <div class="row testimonials-row">
+          <div class="col-md-4 mb-3 testimonial-card" data-index="0">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body text-center">
+                <img src="/img/whatsay1.jpeg" alt="A. Sharma" class="rounded-circle mb-3" width="72"
+                  height="72">
+                <blockquote class="blockquote mb-0">
+                  <p>Transformative coaching - I feel stronger and more mobile than ever.</p>
+                </blockquote>
+                <footer class="blockquote-footer mt-3">Ms Depika Arora</footer>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-3 testimonial-card" data-index="1">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body text-center">
+                <img src="/img/whatsay2.jpeg" alt="R. Kaur" class="rounded-circle mb-3" width="72"
+                  height="72">
+                <blockquote class="blockquote mb-0">
+                  <p>Great rehab program - helped my back pain hugely.</p>
+                </blockquote>
+                <footer class="blockquote-footer mt-3">Mr Raghav S</footer>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-3 testimonial-card" data-index="2">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body text-center">
+                <img src="/img/whatsay3.jpeg" alt="S. Singh" class="rounded-circle mb-3" width="72"
+                  height="72">
+                <blockquote class="blockquote mb-0">
+                  <p>Pilates training created new fitness goals for me.</p>
+                </blockquote>
+                <footer class="blockquote-footer mt-3">Ms Payal Dhir</footer>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FINAL CTA - accessible, high-contrast -->
+    <section class="section-cta-final section-pad reveal" data-reveal aria-labelledby="cta-final-heading">
+      <div class="container text-center">
+        <h2 id="cta-final-heading">Start Your Journey Today</h2>
+        <p class="mb-4">Talk to admissions or apply now to secure your spot.</p>
+        <a href="https://wa.me/919501934391" class="btn btn-pill mr-2" aria-label="Talk to admissions on WhatsApp"
+          target="_blank" rel="noopener">Talk to Admissions (WhatsApp)</a>
+        <a href="/contact-us/" class="btn btn-outline-light" aria-label="Contact us or apply now">Apply Now</a>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ========== FOOTER (reuse on every page) ========== -->
+  <footer class="footer-evy">
+    <div class="container">
+      <div class="row">
+        <!-- Brand / About -->
+        <div class="col-md-4 mb-4">
+          <div class="logo mb-2">
+             Everest Yoga & Pilates Institute
+          </div>
+          <p class="text-muted mb-3" style="max-width:420px">
+            Authentic Yoga Education blending traditional wisdom with modern pedagogy, Pilates Education & Professional Training,  Premium Equipments
+          </p>
+          <div class="social">
+            <a aria-label="Instagram" href="https://www.instagram.com/everestyogapilatesinstitute/" target="_blank" rel="noopener"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a aria-label="YouTube" href="https://www.youtube.com/@everestyogapilatesinstitute/videos" target="_blank" rel="noopener"><i
+                class="fa-brands fa-youtube"></i></a>
+            <a aria-label="Facebook" href="https://www.facebook.com/EverestyogaPilatesinstitute/" target="_blank" rel="noopener"><i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a aria-label="LinkedIn" href="https://www.linkedin.com/company/everest-yoga-institute/about/" target="_blank" rel="noopener"><i
+                class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-2 mb-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="/">Home</a></li>
+            <li><a href="/contact-us/">Enquiry</a></li>
+            <li><a href="/who-we-are/">Who We Are</a></li>
+            <li><a href="/centre-heads/">Centre Heads</a></li>
+            <li><a href="/guest-faculty/">Guest Faculty</a></li>
+          </ul>
+        </div>
+
+        <!-- Programs -->
+        <div class="col-md-3 mb-4">
+          <h6>Programs</h6>
+          <ul class="list-unstyled">
+            <li><a href="/Group-Yoga-Class/">Yoga</a></li>
+            <li><a href="/200Hrs-Pilates-TT/">Pilates Training</a></li>
+            <li><a href="/200Hrs-Foundational-YTTC/">YTTC 200</a></li>
+            <li><a href="/500Hrs-Foundational-YTTC/">YTTC 500</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact / Newsletter -->
+        <div class="col-md-3 mb-4">
+          <h6>Contact</h6>
+          <p class="mb-1"><i class="fa-solid fa-location-dot"></i> Ludhiana, Punjab, India</p>
+         <p class="mb-1"><i class="fa-solid fa-phone"></i> <a href="tel:+919501934392">+91 9501-9 34-392</a></p>
+          <p class="mb-1"><i class="fa-solid fa-phone"></i> <a href="tel:+919501934391" >+91 9501-934-391</a></p>
+          <p class="mb-3 d-flex align-items-center"><i class="fa-solid fa-envelope mr-2"></i> <a
+              href="mailto:yogainstituteeverest@gmail.com">yogainstituteeverest@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="bottom py-3 mt-2 text-center">
+        <small>© 2025 Everest Yoga & Pilates Institute, LLC. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Global scripts -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/effect.js"></script>
+  <script src="/js/home.js"></script>
+  <script>
+    (function ($) {
+      // Ensure this runs after Bootstrap and jQuery are loaded
+      $(function () {
+        // Prevent parent toggle anchors with href="#" from navigating
+        $('.navbar-evy .dropdown-toggle').on('click', function (e) {
+          var href = $(this).attr('href');
+          if (href === '#' || href === '') {
+            // allow bootstrap to toggle the menu — don't navigate
+            e.preventDefault();
+          }
+        });
+
+        // Handle nested submenu toggle on click (Bootstrap 4 doesn't natively handle nested)
+        $('.dropdown-submenu > .dropdown-toggle').on('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var $toggle = $(this);
+          var $parent = $toggle.parent();
+          var $submenu = $parent.find('> .dropdown-menu');
+
+          // Close sibling submenus
+          $parent.siblings('.dropdown-submenu').each(function () {
+            $(this).removeClass('show').find('> .dropdown-menu').removeClass('show').css({ left: '', right: '' });
+          });
+
+          // Toggle this submenu
+          $submenu.toggleClass('show');
+          $parent.toggleClass('show');
+
+          // If submenu would overflow to the right, flip it to the left
+          var rect = $submenu[0].getBoundingClientRect();
+          var vw = Math.max(document.documentElement.clientWidth || 0, window.innerWidth || 0);
+          if (rect.right > vw - 8) {
+            // flip to left
+            $submenu.css({ left: 'auto', right: '100%' });
+          } else {
+            $submenu.css({ left: '100%', right: 'auto' });
+          }
+        });
+
+        // When a top-level dropdown is closed, ensure nested submenus are reset
+        $('.navbar-evy .dropdown').on('hide.bs.dropdown', function () {
+          $(this).find('.dropdown-menu.show').removeClass('show').css({ left: '', right: '' });
+          $(this).find('.dropdown-submenu').removeClass('show');
+        });
+
+        // Defensive: remove any CSS hover-open behaviour applied by older styles (no-op if not present)
+        $('.navbar-evy .dropdown').off('mouseenter mouseleave');
+      });
+    })(jQuery);
+  </script>
+</body>
+
+</html>

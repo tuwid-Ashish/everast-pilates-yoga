@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>Testimonials • Everest Yoga & Pilates Institute</title>
+
+  <!-- Bootstrap 4 (global) -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+
+  <!-- Fonts (global) -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons (global) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Global site CSS (navbar, footer, colors, etc.) -->
+  <link rel="stylesheet" href="../css/global.css">
+
+  <!-- Page-specific CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="/img/Everest-Yoga-logo.png" type="image/x-icon">
+</head>
+
+<body>
+  <!-- NAVBAR (copied from founder/index.html) -->
+  <nav class="navbar navbar-expand-lg navbar-light navbar-evy">
+    <div class="container">
+      <!-- Brand with logo -->
+      <a class="navbar-brand d-flex" href="/">
+        <img src="/img/Everest-Yoga-logo.png" alt="Everest Yoga Logo" class="navbar-logo">
+        <span class="navbar-brand-text">Everest Yoga & Pilates Institute</span>
+      </a>
+
+      <!-- Hamburger button for mobile -->
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#evyNav" aria-controls="evyNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="evyNav">
+        <ul class="navbar-nav ml-auto">
+          <!-- Home -->
+          <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+
+          <!-- About Us (dropdown) -->
+          <li class="nav-item dropdown">
+            <!-- Parent toggle keeps behaviour of opening the menu on click (not navigating).
+                 The actual "About Us" overview page is provided as a menu item below. -->
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              About Us
+            </a>
+            <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+              <!-- Extra explicit menu item linking to the standalone About page -->
+              <a class="dropdown-item" href="/about-us/">About Overview</a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="/who-we-are/">Who We Are</a>
+              <a class="dropdown-item" href="/founder/">Founder – Managing Director</a>
+              <a class="dropdown-item" href="/facilitators/">Facilitators</a>
+              <a class="dropdown-item" href="/centre-heads/">Centre Heads</a>
+              <a class="dropdown-item" href="/guest-faculty/">Guest Faculty</a>
+              <a class="dropdown-item" href="/our-studios/">Our Franchise Centres</a>
+              <a class="dropdown-item" href="/testimonials/">Testimonial</a>
+            </div>
+          </li>
+
+          <!-- Yoga (with submenu) -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="yogaDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              Yoga
+            </a>
+            <div class="dropdown-menu" aria-labelledby="yogaDropdown">
+              <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" id="fusionDropdown" role="button" aria-haspopup="true"
+                  aria-expanded="false">
+                  Fusion Yoga Teacher Training
+                </a>
+                <div class="dropdown-menu" aria-labelledby="fusionDropdown">
+                  <a class="dropdown-item" href="/200Hrs-Foundational-YTTC/">200 Hrs Foundational YTTC</a>
+                  <a class="dropdown-item" href="/500Hrs-Foundational-YTTC/">500 Hrs Professional YTTC</a>
+                  <a class="dropdown-item" href="/Air-Borne-Athletic-TT/">Air Borne Athletic TTC</a>
+                  <a class="dropdown-item" href="/Prenatal-Yoga-TT/">Prenatal Yoga TTC</a>
+                </div>
+              </div>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="/Group-Yoga-Class/">Group Yoga Class</a>
+              <a class="dropdown-item" href="/Kids-Yoga-Class/">Kids Yoga Class</a>
+              <a class="dropdown-item" href="/Therapy-Yoga-Class/">Therapy Yoga Class</a>
+              <a class="dropdown-item" href="/Private-Yoga-Class/">Private Yoga Class</a>
+            </div>
+          </li>
+
+          <!-- Pilates (with submenu) -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="pilatesDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              Pilates
+            </a>
+            <div class="dropdown-menu" aria-labelledby="pilatesDropdown">
+              <a class="dropdown-item" href="/Pilates-Fitness-Classes/">Pilates Fitness Classes</a>
+              <div class="dropdown-divider"></div>
+              <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#" id="pilatesTrainingDropdown" role="button"
+                  aria-haspopup="true" aria-expanded="false">
+                  Pilates Teacher Training
+                </a>
+                <div class="dropdown-menu" aria-labelledby="pilatesTrainingDropdown">
+                  <a class="dropdown-item" href="/200Hrs-Pilates-TT/">200 Hrs Pilates Teacher Training</a>
+                  <a class="dropdown-item" href="/500Hrs-Pilates-TT/">500 Hrs Pilates Teacher Training</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="/store/">Store</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-light ml-lg-2" href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <header class="testimonials-hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-wrap text-center">
+      <span class="eyebrow ">Student Success Stories</span>
+      <h1 class="hero-title text-white">What Our Students Say</h1>
+      <p class="hero-description">
+        Discover how our yoga and pilates programs have transformed lives. From teacher training graduates to fitness
+        enthusiasts,
+        hear authentic stories of growth, healing, and professional success from our global community.
+      </p>
+      <div class="hero-stats mt-4">
+        <div class="row justify-content-center">
+          <div class="col-md-3 col-6 mb-3">
+            <div class="stat-item">
+              <h3>5000+</h3>
+              <p>Happy Students</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6 mb-3">
+            <div class="stat-item">
+              <h3>15+</h3>
+              <p>Countries Reached</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6 mb-3">
+            <div class="stat-item">
+              <h3>98%</h3>
+              <p>Satisfaction Rate</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6 mb-3">
+            <div class="stat-item">
+              <h3>11+</h3>
+              <p>Years Experience</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== FEATURED TESTIMONIALS ===================== -->
+  <section class="featured-testimonials section-pad">
+    <div class="container">
+      <div class="section-head text-center">
+        <h2>Featured Success Stories</h2>
+        <p class="text-muted mb-0">Transformative journeys from our most inspiring graduates</p>
+      </div>
+
+      <div class="row mt-5 g-4">
+        <!-- Featured Testimonial 1 -->
+        <div class="col-lg-4 col-md-6 mb-4 d-flex">
+          <div class="featured-testimonial w-100">
+            <div class="testimonial-image">
+              <img src="/img/testimonial1.jpg?auto=compress&cs=tinysrgb&w=600" alt="Priya Sharma" class="img-fluid">
+            </div>
+            <div class="testimonial-content">
+              <div class="quote-icon">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <blockquote>
+                "I did my 500hrs Advance Yoga Teacher Training (Online) in Multistyle Yoga at Everest Yoga & Pilates Institute.
+                I enjoyed each and every class, loved the way teachers interact with the students, relished the way they
+                motivate students.
+                The course gave an excellent perspective about Yoga for the modern society.
+                Guidelines provided after the course were very helpful to build my own yoga studio. A big thanks to
+                Everest !"
+              </blockquote>
+              <div class="testimonial-author mt-auto">
+                <h5>Vasanthamalar Chenkuttuvan</h5>
+                <p>Founder & Director <br>New Hope Yoga Studio Chennai<br>  Internationally Certified Yoga Teacher</p>
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Testimonial 2 -->
+        <div class="col-lg-4 col-md-6 mb-4 d-flex">
+          <div class="featured-testimonial w-100">
+            <div class="testimonial-image">
+              <img src="/img/testimonial2.jpg?auto=compress&cs=tinysrgb&w=600" alt="Michael Rodriguez"
+                class="img-fluid">
+            </div>
+            <div class="testimonial-content">
+              <div class="quote-icon">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <blockquote>
+                "I completed Yoga Teacher Training, online, from Everest Yoga & Pilates Institute in 2021. I was practicing yoga
+                at personal level for months before joining the training but there was not much improvement in my
+                general fitness. I realized i need to seek guidance. Everest helped me in learning the right way of yoga
+                practices. EYPI guided me in learning the actual methodology of doing yogasanas. I learnt variety of
+                techniques of doing asanas in easier ways. The instructors were deliberate, patient and encouraging.
+                This gave better practice than ever. My transformation is visible to all near and dear ones. Yoga is
+                helpful in achieving fitness. However true gains are really achieved through professional guidance. I
+                recommend Everest Yoga & Pilates to everyone. Don't miss the chance if you are really dedicated to learn Yoga."
+              </blockquote>
+              <div class="testimonial-author mt-auto">
+                <h5>Sneh Sharma</h5>
+                <p>Internationally Certified Yoga Teacher, Currently Teaching in Germany</p>
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Testimonial 3 -->
+        <div class="col-lg-4 col-md-6 mb-4 d-flex">
+          <div class="featured-testimonial w-100">
+            <div class="testimonial-image">
+              <img src="/img/testimonial3.jpg?auto=compress&cs=tinysrgb&w=600" alt="Michael Rodriguez"
+                class="img-fluid">
+            </div>
+            <div class="testimonial-content">
+              <div class="quote-icon">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <blockquote>
+                "My journey with Everest Yoga & Pilates Institute has been very enriching. The first day I texted Mr. Tyagi and
+                talked to Mrs. Tyagi I knew that I was at the right place for my training.
+                Their Teacher Training caters for everyone's needs and empowers you in all angles, not only as a trainee
+                but also as an individual. Their team of teachers is dedicated & experienced & makes us feel
+                comfortable, at the same time making us sweat to reach our goal. I was pleasantly surprised by the
+                variety of techniques taught here. In fact it's a platform that prepares you to be out in the field with
+                its unique human touch. I am really very grateful to the Everest Yoga & Pilates Institute."
+              </blockquote>
+              <div class="testimonial-author mt-auto">
+                <h5>Laure Nirmala Chinatamby</h5>
+                <p>Internationally Certified Yoga Teacher <br> Currently Marketing Manager <br> A Chinatamby Co. Ltd</p>
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS GRID ===================== -->
+  <!-- ===================== TESTIMONIALS GRID ===================== -->
+  <section class="testimonials-grid section-pad bg-light">
+    <div class="container">
+      <div class="section-head text-center">
+        <h2>What Our Students Say</h2>
+        <p class="text-muted mb-0">Real experiences from 535+ satisfied students at Everest Yoga & Pilates Institute</p>
+      </div>
+
+      <div class="row mt-5">
+        <!-- Testimonial 1 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card h-100">
+            <div class="card-header">
+              <img
+                src="https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=300"
+                alt="Arshdeep Kaur" class="testimonial-avatar">
+              <div class="author-info">
+                <h6>Arshdeep Kaur</h6>
+                <p>Yoga Class Member • 2+ Years</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="rating mb-3">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>"It's a great place to learn yoga and practice regularly. The instructors are highly skilled and create
+                a welcoming environment. I feel completely stress-free after every session and have noticed significant
+                improvements in my flexibility and mental clarity. I highly recommend Everest to anyone looking to
+                embrace a healthier lifestyle through authentic yoga practice."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card h-100">
+            <div class="card-header">
+              <img
+                src="https://images.pexels.com/photos/4498606/pexels-photo-4498606.jpeg?auto=compress&cs=tinysrgb&w=300"
+                alt="Vikram" class="testimonial-avatar">
+              <div class="author-info">
+                <h6>Vikram Singh</h6>
+                <p>200Hr YTTC Graduate • 2023</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="rating mb-3">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>"Extremely professional yoga academy with experienced instructors. The curriculum was comprehensive,
+                covering anatomy, philosophy, and teaching methodology in depth. The hands-on training and practical
+                teaching sessions gave me the confidence to start my own yoga classes. Highly recommended for serious
+                yoga practitioners looking to become certified teachers."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card h-100">
+            <div class="card-header">
+              <img
+                src="https://images.pexels.com/photos/8612992/pexels-photo-8612992.jpeg?auto=compress&cs=tinysrgb&w=300"
+                alt="Lalit Kumar" class="testimonial-avatar">
+              <div class="author-info">
+                <h6>Lalit Kumar</h6>
+                <p>500Hr YTTC Graduate • 2022</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="rating mb-3">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>"Excellent yoga institute with top-notch facilities and world-class instructors. The 500-hour advanced
+                training transformed my understanding of yoga at a deeper level. The practical teaching experience and
+                mentorship provided here are unmatched. The institute truly prepares you for a successful career as a
+                professional yoga teacher."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card h-100">
+            <div class="card-header">
+              <img
+                src="https://images.pexels.com/photos/8613320/pexels-photo-8613320.jpeg?auto=compress&cs=tinysrgb&w=300"
+                alt="Raj Sachdeva" class="testimonial-avatar">
+              <div class="author-info">
+                <h6>Raj Sachdeva</h6>
+                <p>Pilates Training Participant • 2024</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="rating mb-3">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+              <p>"Overall mind-blowing experience! The Pilates equipment training was incredibly detailed and the
+                instructors ensured we understood every aspect of reformer mechanics and client safety. The hands-on
+                practice sessions with real equipment gave me the confidence to work with clients immediately after
+                certification. Investment worth every penny!"</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 5 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card h-100">
+            <div class="card-header">
+              <img
+                src="https://images.pexels.com/photos/8613092/pexels-photo-8613092.jpeg?auto=compress&cs=tinysrgb&w=300"
+                alt="Rakesh" class="testimonial-avatar">
+              <div class="author-info">
+                <h6>Rakesh Sharma</h6>
+                <p>Group Yoga Class • 1 Year</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="rating mb-3">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>"Great atmosphere with positive energy throughout the studio. The group classes are perfectly sized,
+                allowing for individual attention while maintaining community spirit. The instructors are friendly,
+                knowledgeable, and always willing to help with modifications. The clean, peaceful environment makes
+                every session a refreshing experience."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 6 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card h-100">
+            <div class="card-header">
+              <img
+                src="https://images.pexels.com/photos/8613314/pexels-photo-8613314.jpeg?auto=compress&cs=tinysrgb&w=300"
+                alt="Karam" class="testimonial-avatar">
+              <div class="author-info">
+                <h6>Karam Singh</h6>
+                <p>Private Therapy Session Client</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="rating mb-3">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>"Excellent service and personalized attention during therapeutic sessions. I came here with chronic
+                back pain and after just 8 weeks of targeted yoga therapy, I've seen remarkable improvement. The
+                therapists are certified and truly understand body mechanics. They created a customized program that
+                addressed my specific needs perfectly."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 7 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card h-100">
+            <div class="card-header">
+              <img
+                src="https://images.pexels.com/photos/8436595/pexels-photo-8436595.jpeg?auto=compress&cs=tinysrgb&w=300"
+                alt="Priya Sharma" class="testimonial-avatar">
+              <div class="author-info">
+                <h6>Priya Sharma</h6>
+                <p>Pilates Fitness Classes • 6 Months</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="rating mb-3">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>"They have very well-trained staff who genuinely care about their clients' progress and wellbeing. The
+                Pilates instructors are certified professionals who pay attention to form and alignment in every
+                movement. The equipment is top-quality and well-maintained. I've achieved visible results in core
+                strength and posture in just 6 months."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 8 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card h-100">
+            <div class="card-header">
+              <img
+                src="https://images.pexels.com/photos/8613097/pexels-photo-8613097.jpeg?auto=compress&cs=tinysrgb&w=300"
+                alt="Neha Malhotra" class="testimonial-avatar">
+              <div class="author-info">
+                <h6>Neha Malhotra</h6>
+                <p>Yoga & Pilates Member • 8 Months</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="rating mb-3">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>"From the moment you walk in, the ambiance sets the tone — clean, calming, and beautifully designed to
+                make you feel at ease. The studio has separate areas for yoga and Pilates with premium equipment. The
+                combination of both practices has given me incredible results in flexibility, strength, and overall
+                wellness. Highly professional setup!"</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 9 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card h-100">
+            <div class="card-header">
+              <img
+                src="https://images.pexels.com/photos/8613099/pexels-photo-8613099.jpeg?auto=compress&cs=tinysrgb&w=300"
+                alt="Anjali Verma" class="testimonial-avatar">
+              <div class="author-info">
+                <h6>Anjali Verma</h6>
+                <p>Prenatal Yoga Client • 2024</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="rating mb-3">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>"The prenatal yoga program here is absolutely wonderful! The instructors are specially trained in
+                pregnancy yoga and understand the unique needs of expecting mothers. The gentle poses helped me manage
+                pregnancy discomfort, prepare for childbirth, and stay active throughout. The postnatal sessions were
+                equally beneficial for recovery. Grateful for this safe, supportive space!"</p>
+            </div>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIAL STATS ===================== -->
+  <section class="testimonial-stats section-pad bg-primary text-white">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3 class="stat-number" data-target="1000">0</h3>
+            <p class="stat-label">Graduates Worldwide</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i class="fas fa-star"></i>
+            </div>
+            <h3 class="stat-number" data-target="98">0</h3>
+            <p class="stat-label">% Student Satisfaction</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i class="fas fa-globe"></i>
+            </div>
+            <h3 class="stat-number" data-target="15">0</h3>
+            <p class="stat-label">Countries Reached</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <h3 class="stat-number" data-target="11">0</h3>
+            <p class="stat-label">Years of Excellence</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA SECTION ===================== -->
+  <section class="testimonial-cta section-pad">
+    <div class="container text-center">
+      <h2>Ready to Start Your Own Success Story?</h2>
+      <p class="lead mb-4">Join thousands of satisfied students who have transformed their lives through our programs
+      </p>
+      <div class="cta-buttons">
+        <a href="/contact-us/" class="btn btn-primary btn-lg mr-3">Start Your Journey</a>
+        <a href="https://wa.me/919501934391" target="_blank" rel="noopener" class="btn btn-outline-primary btn-lg">
+          Talk to Admissions
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (global styles) -->
+  <footer class="footer-evy">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="logo mb-2">
+             Everest Yoga & Pilates Institute
+          </div>
+          <p class="text-muted mb-3" style="max-width:420px">
+            Authentic Yoga Education blending traditional wisdom with modern pedagogy, Pilates Education & Professional Training,  Premium Equipments
+          </p>
+          <div class="social">
+            <a aria-label="Instagram" href="https://www.instagram.com/everestyogapilatesinstitute/" target="_blank"
+              rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+            <a aria-label="YouTube" href="https://www.youtube.com/@everestyogapilatesinstitute/videos" target="_blank"
+              rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+            <a aria-label="Facebook" href="https://www.facebook.com/EverestyogaPilatesinstitute/" target="_blank"
+              rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+            <a aria-label="LinkedIn" href="https://www.linkedin.com/company/everest-yoga-institute/about/"
+              target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="/">Home</a></li>
+            <li><a href="/contact-us/">Enquiry</a></li>
+            <li><a href="/who-we-are/">Who We Are</a></li>
+            <li><a href="/centre-heads/">Centre Heads</a></li>
+            <li><a href="/guest-faculty/">Guest Faculty</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6>Programs</h6>
+          <ul class="list-unstyled">
+            <li><a href="/Group-Yoga-Class/">Yoga</a></li>
+            <li><a href="/200Hrs-Pilates-TT/">Pilates Training</a></li>
+            <li><a href="/200Hrs-Foundational-YTTC/">YTTC 200</a></li>
+            <li><a href="/500Hrs-Foundational-YTTC/">YTTC 500</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6>Contact</h6>
+          <p class="mb-1"><i class="fa-solid fa-location-dot"></i> Ludhiana, Punjab, India</p>
+          <p class="mb-1"><i class="fa-solid fa-phone"></i> <a href="tel:+919501934392">+91 9501-9 34-392</a></p>
+          <p class="mb-1"><i class="fa-solid fa-phone"></i> <a href="tel:+919501934391">+91 9501-934-391</a></p>
+          <p class="mb-3 d-flex align-items-center"><i class="fa-solid fa-envelope mr-2"></i> <a
+              href="mailto:yogainstituteeverest@gmail.com">yogainstituteeverest@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="bottom py-3 mt-2 text-center">
+        <small>© 2025 Everest Yoga & Pilates Institute, LLC. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB (global styles) -->
+  <a class="whatsapp-fab" href="https://wa.me/919501934391" target="_blank" rel="noopener"
+    aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp" style="font-size:1.4rem"></i>
+  </a>
+
+  <!-- Global scripts -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Page-specific JS -->
+  <script src="../js/effect.js"></script>
+  <script src="../js/home.js"></script>
+
+  <script>
+    // Animated counters for stats
+    function animateCounters() {
+      const counters = document.querySelectorAll('.stat-number');
+      const duration = 2000; // 2 seconds
+
+      counters.forEach(counter => {
+        const target = parseInt(counter.getAttribute('data-target'));
+        const increment = target / (duration / 16); // 60fps
+        let current = 0;
+
+        const updateCounter = () => {
+          current += increment;
+          if (current < target) {
+            counter.textContent = Math.floor(current);
+            requestAnimationFrame(updateCounter);
+          } else {
+            counter.textContent = target;
+          }
+        };
+
+        updateCounter();
+      });
+    }
+
+    // Trigger animation when stats section is in view
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateCounters();
+          observer.unobserve(entry.target);
+        }
+      });
+    });
+
+    const statsSection = document.querySelector('.testimonial-stats');
+    if (statsSection) {
+      observer.observe(statsSection);
+    }
+
+    // Add click handlers for video testimonials
+    document.querySelectorAll('.video-placeholder').forEach(video => {
+      video.addEventListener('click', function () {
+        // In a real implementation, this would open a modal or redirect to video
+        alert('Video testimonial would play here. Integration with YouTube/Vimeo can be added.');
+      });
+    });
+  </script>
+
+</body>
+
+</html>
